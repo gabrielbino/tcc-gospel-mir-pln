@@ -1,0 +1,1426 @@
+
+==============================================================================
+1. CORPUS CONSOLIDADO
+==============================================================================
+Faixas com áudio íntegro (manifesto): 168
+Versões removidas (Decisão 14.2):
+  - Cassiane — Com Muito Louvor (Playback) (2007, F1)
+  - Trazendo a Arca — Sobre as Águas (Ao Vivo) (2007, F1)
+  - Trazendo a Arca — Trazendo a Arca (Ao Vivo) (2024, F3)
+  - Bruna Karla — Quando Eu Chorar (Playback) (2009, F2)
+  - Anderson Freire — Raridade (Playback) (2013, F2)
+  - Casa Worship — Era Eu - Acoustic Session (2020, F3)
+
+CORPUS FINAL: 162 faixas | artistas: 17 | álbuns: 108
+  F1:  35 (21.6%)
+  F2:  59 (36.4%)
+  F3:  68 (42.0%)
+
+Faixas por artista:
+artista_busca
+Aline Barros       10
+Diante do Trono    10
+Fernanda Brum      10
+Oficina G3         10
+Voz da Verdade     10
+Renascer Praise    10
+Gabriela Rocha     10
+Thalles Roberto    10
+Fernandinho        10
+Isaias Saad        10
+Isadora Pompeo     10
+Cassiane            9
+Bruna Karla         9
+Casa Worship        9
+Anderson Freire     9
+Trazendo a Arca     8
+Julliany Souza      8
+
+Condição de gravação × fase:
+fase      F1  F2  F3  All
+versao_t                 
+acustico   0   2   0    2
+ao_vivo   10  21  17   48
+estudio   24  36  49  109
+playback   1   0   2    3
+All       35  59  68  162
+
+Proporção de gravações ao vivo por fase:
+fase
+F1    0.286
+F2    0.356
+F3    0.250
+
+Repertório infantil: 8 | playback restantes: 3 | letras suspeitas: 18 | núcleo (sem os três): 133
+Ano: mín 2000 | máx 2026
+Base 31: (162, 31) | AST: (162, 768) | BERTimbau: (162, 768)
+Acaso — artista: 0.059 | álbum: 0.014
+Letras com menos de 40 caracteres: 0
+
+==============================================================================
+4.3 COMPARAÇÃO DAS REPRESENTAÇÕES TEXTUAIS (N = 162)
+==============================================================================
+Consistência BERTimbau recalculado × arquivo da fusão: dif. máx = 5.87e-08 | cosseno mín = 1.0000
+   Modelo  Artista k=1  Artista k=5  Artista k=10  Álbum k=1  Álbum k=5  Álbum k=10  PCA 90%    2D
+BERTimbau        0.228        0.168         0.137      0.074      0.056       0.038       70 15.1%
+ModBERTBr        0.191        0.181         0.151      0.068      0.057       0.041       60 17.5%
+Acaso — artista 0.059 | álbum 0.014
+Letras segmentadas (>1 janela): BERTimbau 18 (máx 3 janelas) | ModBERTBr 0
+Sobreposição média dos 10 vizinhos: 49.0%
+Faixas com álbum compartilhado por outra faixa do corpus: 84
+
+==============================================================================
+4.x COMPARAÇÃO DAS REPRESENTAÇÕES ACÚSTICAS (N = 162)
+==============================================================================
+            Representação  Dim   k=1   k=5  k=10 Ganho k=1  PCA 90%    2D
+    Base (31 descritores)   31 0.241 0.180 0.141     4.07x       15 45.3%
+Rota A (CNN sobre imagem) 2048 0.160 0.128 0.111     2.71x       98 11.7%
+             Rota B (AST)  768 0.278 0.214 0.173     4.70x       57 23.2%
+Acaso (artista): 0.059
+
+==============================================================================
+4.4.1 PADRÕES ACÚSTICOS — 31 DESCRITORES (N = 162)
+==============================================================================
+
+PCA — variância acumulada (acústico 31):
+     2 componentes: 45.3%
+     3 componentes: 55.1%
+     5 componentes: 66.9%
+    10 componentes: 82.9%
+    15 componentes: 90.5%
+    20 componentes: 95.4%
+  90% em 15 componentes | 95% em 20 componentes | 2D 45.3% | 3D 55.1%
+
+Varredura do eps (acústico 31), min_samples = 5:
+ eps  agrupamentos  ruido  ruido_pct  maior
+0.20             1    156       96.3      6
+0.22             1    155       95.7      7
+0.24             2    149       92.0      8
+0.26             3    143       88.3      8
+0.28             5    131       80.9      8
+0.30             6    124       76.5     10
+0.32             8    101       62.3     14
+0.34             8     78       48.1     27
+0.36            10     60       37.0     27
+0.38            10     39       24.1     28
+0.40             8     31       19.1     29
+0.42             7     23       14.2     32
+0.44             5     15        9.3     54
+0.46             5     10        6.2     54
+0.48             4      8        4.9     56
+0.50             1      4        2.5    158
+0.52             1      3        1.9    159
+0.54             1      3        1.9    159
+0.56             1      0        0.0    162
+0.58             1      0        0.0    162
+0.60             1      0        0.0    162
+0.62             1      0        0.0    162
+0.64             1      0        0.0    162
+0.66             1      0        0.0    162
+0.68             1      0        0.0    162
+0.70             1      0        0.0    162
+0.72             1      0        0.0    162
+0.74             1      0        0.0    162
+0.76             1      0        0.0    162
+0.78             1      0        0.0    162
+0.80             1      0        0.0    162
+0.82             1      0        0.0    162
+0.84             1      0        0.0    162
+0.86             1      0        0.0    162
+0.88             1      0        0.0    162
+0.90             1      0        0.0    162
+0.92             1      0        0.0    162
+0.94             1      0        0.0    162
+0.96             1      0        0.0    162
+0.98             1      0        0.0    162
+1.00             1      0        0.0    162
+1.02             1      0        0.0    162
+1.04             1      0        0.0    162
+1.06             1      0        0.0    162
+1.08             1      0        0.0    162
+1.10             1      0        0.0    162
+1.12             1      0        0.0    162
+1.14             1      0        0.0    162
+1.16             1      0        0.0    162
+1.18             1      0        0.0    162
+1.20             1      0        0.0    162
+
+>>> eps adotado (acústico 31) = 0.38 [regra: ruído ≤ 30% e maior agrupamento ≤ 60%, máximo de agrupamentos] -> 10 agrupamentos, 39 ruído
+>>> Silhouette (acústico 31, no espaço UMAP, sem ruído): 0.460
+
+Agrupamento × fase (acústico 31):
+fase     F1  F2  F3  All
+cluster                 
+-1       12  17  10   39
+0         3  16   9   28
+1         3   1  18   22
+2         4   2   1    7
+3         3   6   7   16
+4         2   3   6   11
+5         2   6   2   10
+6         2   1   5    8
+7         2   1   2    5
+8         0   3   4    7
+9         2   3   4    9
+All      35  59  68  162
+
+Agrupamento × condição de gravação (acústico 31):
+versao_t  acustico  ao_vivo  estudio  playback
+cluster                                       
+-1               0       12       26         1
+ 0               0       11       16         1
+ 1               0        1       21         0
+ 2               1        0        5         1
+ 3               0        6       10         0
+ 4               1        9        1         0
+ 5               0        2        8         0
+ 6               0        1        7         0
+ 7               0        2        3         0
+ 8               0        2        5         0
+ 9               0        2        7         0
+
+Proporção de cada fase por agrupamento (acústico 31):
+fase        F1     F2     F3
+cluster                     
+-1       0.308  0.436  0.256
+0        0.107  0.571  0.321
+1        0.136  0.045  0.818
+2        0.571  0.286  0.143
+3        0.188  0.375  0.438
+4        0.182  0.273  0.545
+5        0.200  0.600  0.200
+6        0.250  0.125  0.625
+7        0.400  0.200  0.400
+8        0.000  0.429  0.571
+9        0.222  0.333  0.444
+corpus   0.216  0.364  0.420
+
+Conteúdo dos agrupamentos (acústico 31) — [I]=infantil [P]=playback [S]=letra suspeita:
+
+--- RUÍDO (n=39) | fases {'F1': 12, 'F2': 17, 'F3': 10} | artista mais frequente: Oficina G3 (5/39) | anos 2000–2022
+     Aline Barros     | Sonda-me, Usa-me (Ao Vivo)                                   | 2004 F1 ao_vivo [S]
+     Anderson Freire  | Acalma o Meu Coração                                         | 2013 F2 estudio 
+     Anderson Freire  | Efésios 6                                                    | 2014 F2 estudio 
+     Anderson Freire  | A Glória é Tua                                               | 2018 F3 estudio [S]
+     Bruna Karla      | Sou Humano                                                   | 2009 F2 estudio 
+     Bruna Karla      | Deixar a Lágrima Rolar                                       | 2012 F2 estudio 
+     Bruna Karla      | Jamais Deixarei Você                                         | 2012 F2 estudio [S]
+     Bruna Karla      | Cicatrizes                                                   | 2014 F2 estudio 
+     Casa Worship     | A Casa É Sua (Ao Vivo)                                       | 2019 F3 ao_vivo 
+     Casa Worship     | Sinto Fluir (Ao Vivo)                                        | 2019 F3 ao_vivo 
+     Casa Worship     | Vento Impetuoso                                              | 2019 F3 estudio 
+     Cassiane         | 500 Graus                                                    | 2001 F1 estudio 
+     Cassiane         | A Cura                                                       | 2003 F1 estudio 
+     Cassiane         | Todavia Me Alegrarei - Drive In                              | 2020 F3 estudio 
+     Diante do Trono  | O Cheiro das Águas (Ao Vivo)                                 | 2000 F1 ao_vivo 
+     Diante do Trono  | Coração Igual ao Teu (Ao Vivo)                               | 2001 F1 ao_vivo 
+     Diante do Trono  | Diante do Trono (Ao Vivo)                                    | 2007 F1 ao_vivo 
+     Diante do Trono  | Digno É o Cordeiro (Ao Vivo)                                 | 2009 F2 ao_vivo 
+     Fernanda Brum    | Cura-me                                                      | 2008 F1 estudio 
+     Fernanda Brum    | A Tua Glória Faz                                             | 2010 F2 estudio 
+     Fernandinho      | Uma Coisa Peço Ao Senhor (Ao Vivo)                          | 2012 F2 ao_vivo [S]
+     Gabriela Rocha   | Eu Navegarei                                                 | 2018 F3 estudio 
+     Isadora Pompeo   | Oi, Jesus                                                    | 2017 F3 estudio 
+     Isaias Saad      | Espírito Vem (feat. Juliano Son)                             | 2018 F3 estudio 
+     Julliany Souza   | Como Na Primeira Vez + Eu Navegarei                          | 2022 F3 estudio [S]
+     Oficina G3       | Além do Que os Olhos Podem Ver                               | 2006 F1 estudio 
+     Oficina G3       | Incondicional                                                | 2008 F1 estudio 
+     Oficina G3       | Aos Pés da Cruz                                              | 2013 F2 estudio 
+     Oficina G3       | Água Viva                                                    | 2013 F2 estudio 
+     Oficina G3       | Lágrimas (feat. Leonardo Gonçalves)                          | 2013 F2 estudio 
+     Renascer Praise  | Há um Lugar (Ao vivo)                                        | 2006 F1 ao_vivo [S]
+     Renascer Praise  | Novo Dia, Novo Tempo (Ao Vivo)                               | 2012 F2 ao_vivo 
+     Renascer Praise  | Nada Se Compara (Ao Vivo)                                    | 2012 F2 ao_vivo 
+     Renascer Praise  | Restitui (Live)                                              | 2013 F2 ao_vivo 
+     Thalles Roberto  | Filho Meu                                                    | 2013 F2 estudio 
+     Thalles Roberto  | Pai Eu Não Confio em Mim                                     | 2013 F2 estudio 
+     Voz da Verdade   | Voz da Verdade                                               | 2001 F1 estudio 
+     Voz da Verdade   | Escudo                                                       | 2007 F1 estudio 
+     Voz da Verdade   | O Escudo (Playback)                                          | 2022 F3 playback [P]
+
+--- Agrupamento 0 (n=28) | fases {'F1': 3, 'F2': 16, 'F3': 9} | artista mais frequente: Anderson Freire (5/28) | anos 2002–2024
+     Aline Barros     | Ressuscita-me (Ao Vivo)                                      | 2011 F2 ao_vivo 
+     Anderson Freire  | Raridade                                                     | 2013 F2 estudio 
+     Anderson Freire  | A Igreja Vem                                                 | 2013 F2 estudio 
+     Anderson Freire  | Coração Valente                                              | 2014 F2 estudio [S]
+     Anderson Freire  | O Mapa do Tesouro (feat. Gisele Nascimento)                  | 2014 F2 estudio 
+     Anderson Freire  | Primeira Essência (Jardim Particular) [feat. Irmaos Freire]  | 2014 F2 estudio 
+     Bruna Karla      | Deus Vem Me Socorrer (Ao Vivo)                               | 2011 F2 ao_vivo 
+     Casa Worship     | O Céu É O Meu Lugar                                          | 2019 F3 estudio 
+     Cassiane         | Com Muito Louvor                                             | 2014 F2 estudio 
+     Cassiane         | O Leão e o Cordeiro                                          | 2018 F3 estudio [S]
+     Fernanda Brum    | Não é Tarde (feat. Fernanda Brum)                            | 2014 F2 estudio 
+     Fernanda Brum    | Romanos 8:26 (Ao Vivo)                                       | 2023 F3 ao_vivo 
+     Fernandinho      | Caia Fogo (Ao Vivo)                                          | 2012 F2 ao_vivo 
+     Fernandinho      | O Hino (Ao Vivo)                                             | 2012 F2 ao_vivo 
+     Fernandinho      | Galileu (Ao Vivo)                                            | 2015 F2 ao_vivo 
+     Isadora Pompeo   | Hey, Pai (feat. Marcela Tais) [Ao Vivo]                      | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Ovelhinha (Ao Vivo)                                          | 2024 F3 ao_vivo 
+     Isaias Saad      | Estou Aqui (feat. Luma Elpidio)                              | 2018 F3 estudio 
+     Julliany Souza   | Me Derramar                                                  | 2022 F3 estudio 
+     Renascer Praise  | Eu me Rendo                                                  | 2006 F1 estudio 
+     Renascer Praise  | Pelo Sangue (Ao Vivo)                                        | 2012 F2 ao_vivo [S]
+     Renascer Praise  | Plano Melhor (Ao Vivo)                                       | 2017 F3 ao_vivo 
+     Thalles Roberto  | Escrita pelo Dedo de Deus (Ao Vivo)                          | 2013 F2 ao_vivo 
+     Trazendo a Arca  | Deus de Promessas                                            | 2012 F2 estudio 
+     Voz da Verdade   | Pra Que                                                      | 2002 F1 estudio 
+     Voz da Verdade   | Sou Um Milagre                                               | 2007 F1 estudio 
+     Voz da Verdade   | Um Novo Ser (feat. Voz da Verdade)                           | 2010 F2 estudio 
+     Voz da Verdade   | Espelho (Playback)                                           | 2021 F3 playback [P]
+
+--- Agrupamento 1 (n=22) | fases {'F1': 3, 'F2': 1, 'F3': 18} | artista mais frequente: Aline Barros (8/22) | anos 2006–2026
+     Aline Barros     | Sabão Animado                                                | 2026 F3 estudio [I]
+     Aline Barros     | Pedro, Tiago E João                                          | 2026 F3 estudio [I]
+     Aline Barros     | Homenzinho Torto                                             | 2026 F3 estudio [I]
+     Aline Barros     | Estou Seguindo A Jesus Cristo                                | 2026 F3 estudio [I]
+     Aline Barros     | Dança do Pinguim                                             | 2026 F3 estudio [I]
+     Aline Barros     | Dança Do Canguru                                             | 2026 F3 estudio [I]
+     Aline Barros     | Chévere                                                      | 2026 F3 estudio [I]
+     Aline Barros     | Cabeça, Ombro, Joelho e Pé                                   | 2026 F3 estudio [I]
+     Casa Worship     | Eu Te Vejo Em Tudo                                           | 2019 F3 estudio 
+     Casa Worship     | Era Eu                                                       | 2019 F3 estudio 
+     Fernandinho      | Deus Não Está Morto                                        | 2018 F3 estudio 
+     Gabriela Rocha   | Teu Santo Nome                                               | 2014 F2 estudio 
+     Gabriela Rocha   | Os Sonhos de Deus                                            | 2022 F3 estudio 
+     Gabriela Rocha   | Hino da Vitória                                              | 2022 F3 estudio 
+     Isaias Saad      | Ousado Amor                                                  | 2018 F3 estudio 
+     Julliany Souza   | Tudo Sobre Ele                                               | 2024 F3 estudio 
+     Julliany Souza   | Eu e Minha Casa                                              | 2025 F3 estudio [S]
+     Julliany Souza   | AH, JESUS / CORAÇÃO IGUAL AO TEU                             | 2026 F3 estudio 
+     Thalles Roberto  | A Resposta                                                   | 2017 F3 estudio 
+     Trazendo a Arca  | Tua Graça Me Basta                                           | 2006 F1 estudio 
+     Trazendo a Arca  | Marca da Promessa (Ao Vivo)                                  | 2007 F1 ao_vivo 
+     Voz da Verdade   | Além Do Rio Azul                                             | 2007 F1 estudio 
+
+--- Agrupamento 2 (n=7) | fases {'F1': 4, 'F2': 2, 'F3': 1} | artista mais frequente: Fernanda Brum (3/7) | anos 2000–2019
+     Bruna Karla      | Tudo é Possível                                              | 2019 F3 estudio 
+     Cassiane         | Hino da Vitória (Playback)                                   | 2007 F1 playback [P]
+     Diante do Trono  | Eis-me Aqui                                                  | 2004 F1 estudio 
+     Fernanda Brum    | Espírito Santo                                               | 2002 F1 estudio 
+     Fernanda Brum    | Eu Vou Abrir o Meu Coração (feat. Fernanda Brum) [Acústico | 2014 F2 acustico [S]
+     Fernanda Brum    | O Que Sua Glória Fez Comigo                                  | 2015 F2 estudio [S]
+     Oficina G3       | Perfeito Amor                                                | 2000 F1 estudio 
+
+--- Agrupamento 3 (n=16) | fases {'F1': 3, 'F2': 6, 'F3': 7} | artista mais frequente: Oficina G3 (3/16) | anos 2006–2024
+     Anderson Freire  | Canção do Céu                                                | 2014 F2 estudio 
+     Casa Worship     | Atraídos Pelo Fogo                                           | 2019 F3 estudio 
+     Diante do Trono  | Me Ama (Live)                                                | 2011 F2 ao_vivo 
+     Fernandinho      | Ainda Que a Figueira (Ao Vivo)                               | 2009 F2 ao_vivo 
+     Fernandinho      | A Alegria do Senhor (Ao Vivo)                                | 2012 F2 ao_vivo 
+     Isadora Pompeo   | Eu Sei Que Vem (Ao Vivo)                                     | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Seja Forte                                                   | 2020 F3 estudio 
+     Isaias Saad      | Seu Amor                                                     | 2019 F3 estudio 
+     Isaias Saad      | Ruja o Leão / Que Se Abram os Céus (Ao Vivo)                 | 2021 F3 ao_vivo 
+     Isaias Saad      | Bondade de Deus (En Vivo)                                    | 2022 F3 estudio 
+     Julliany Souza   | Canção Que Não Envelhece                                     | 2024 F3 estudio 
+     Oficina G3       | Meus Próprios Meios                                          | 2008 F1 estudio 
+     Oficina G3       | Encontro (feat. Roberto Diamanso)                            | 2013 F2 estudio 
+     Oficina G3       | João                                                         | 2016 F2 estudio 
+     Renascer Praise  | Andando Sóbre as Águas (Ao vivo)                             | 2006 F1 ao_vivo 
+     Trazendo a Arca  | Trazendo A Arca                                              | 2006 F1 estudio 
+
+--- Agrupamento 4 (n=11) | fases {'F1': 2, 'F2': 3, 'F3': 6} | artista mais frequente: Isadora Pompeo (3/11) | anos 2001–2025
+     Diante do Trono  | Preciso de Ti (Ao Vivo)                                      | 2001 F1 ao_vivo 
+     Diante do Trono  | Quero Subir (Ao Vivo)                                        | 2001 F1 ao_vivo 
+     Fernandinho      | Todas As Coisas (Ao Vivo)                                    | 2009 F2 ao_vivo 
+     Fernandinho      | Nada Além do Sangue (feat. Paula Santos) [Acústico]         | 2014 F2 acustico 
+     Gabriela Rocha   | Me Atraiu (Ao Vivo)                                          | 2023 F3 ao_vivo 
+     Isadora Pompeo   | Minha Morada (Ao Vivo)                                       | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Toca em Mim de Novo (Ao Vivo)                                | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Aliança (Ao Vivo)                                            | 2024 F3 ao_vivo 
+     Julliany Souza   | Quem É Esse? (Ao Vivo)                                       | 2025 F3 ao_vivo 
+     Renascer Praise  | 1000 Graus (Live)                                            | 2013 F2 ao_vivo 
+     Renascer Praise  | Escape                                                       | 2023 F3 estudio 
+
+--- Agrupamento 5 (n=10) | fases {'F1': 2, 'F2': 6, 'F3': 2} | artista mais frequente: Bruna Karla (3/10) | anos 2000–2020
+     Bruna Karla      | Quando Eu Chorar                                             | 2009 F2 estudio [S]
+     Bruna Karla      | Que Bom Você Chegou                                          | 2009 F2 estudio [S]
+     Bruna Karla      | Acima da Média                                               | 2012 F2 estudio 
+     Cassiane         | Minha Bênção                                                 | 2001 F1 estudio 
+     Cassiane         | Amigo Espírito Santo                                         | 2011 F2 estudio 
+     Diante do Trono  | Águas Purificadoras (Ao Vivo)                                | 2000 F1 ao_vivo 
+     Diante do Trono  | Canção do Apocalipse (Live)                                  | 2010 F2 ao_vivo 
+     Gabriela Rocha   | Ninguém Explica Deus (feat. Gabriela Rocha)                  | 2015 F2 estudio 
+     Thalles Roberto  | Mesmo Sem Entender                                           | 2019 F3 estudio [S]
+     Trazendo a Arca  | Lembra Senhor                                                | 2020 F3 estudio 
+
+--- Agrupamento 6 (n=8) | fases {'F1': 2, 'F2': 1, 'F3': 5} | artista mais frequente: Trazendo a Arca (3/8) | anos 2006–2024
+     Casa Worship     | Cruz (feat. Casa Worship)                                    | 2019 F3 estudio 
+     Casa Worship     | Yeshua                                                       | 2020 F3 estudio 
+     Cassiane         | A Carta                                                      | 2015 F2 estudio 
+     Gabriela Rocha   | Creio Que Tu És a Cura                                       | 2021 F3 estudio 
+     Julliany Souza   | Lindo Momento (Ao Vivo)                                      | 2024 F3 ao_vivo 
+     Trazendo a Arca  | Olha Pra Mim                                                 | 2006 F1 estudio 
+     Trazendo a Arca  | Já Posso Suportar (feat. Trazendo a Arca)                    | 2008 F1 estudio 
+     Trazendo a Arca  | Sobre as Águas                                               | 2020 F3 estudio [S]
+
+--- Agrupamento 7 (n=5) | fases {'F1': 2, 'F2': 1, 'F3': 2} | artista mais frequente: Voz da Verdade (2/5) | anos 2002–2026
+     Isaias Saad      | Enche - Me (Ao Vivo)                                         | 2019 F3 ao_vivo 
+     Isaias Saad      | Deus de Detalhes                                             | 2026 F3 estudio 
+     Thalles Roberto  | Eu Escolho Deus (Ao Vivo)                                    | 2013 F2 ao_vivo [S]
+     Voz da Verdade   | Projeto no Deserto                                           | 2002 F1 estudio 
+     Voz da Verdade   | Renova - Me                                                  | 2007 F1 estudio 
+
+--- Agrupamento 8 (n=7) | fases {'F1': 0, 'F2': 3, 'F3': 4} | artista mais frequente: Fernanda Brum (2/7) | anos 2009–2023
+     Fernanda Brum    | Liberta-me                                                   | 2012 F2 estudio 
+     Fernanda Brum    | Onde o Fogo Não Apaga (Ao Vivo)                              | 2023 F3 ao_vivo 
+     Fernandinho      | Grandes Coisas (Ao Vivo)                                     | 2009 F2 ao_vivo 
+     Gabriela Rocha   | Atos 2                                                       | 2016 F2 estudio 
+     Isadora Pompeo   | Eu Tenho Você                                                | 2021 F3 estudio 
+     Isadora Pompeo   | Bênçãos Que Não Têm Fim (Counting My Blessings)              | 2023 F3 estudio 
+     Thalles Roberto  | Escolho Deus                                                 | 2020 F3 estudio [S]
+
+--- Agrupamento 9 (n=9) | fases {'F1': 2, 'F2': 3, 'F3': 4} | artista mais frequente: Thalles Roberto (3/9) | anos 2000–2019
+     Fernanda Brum    | Amo o Senhor                                                 | 2002 F1 estudio 
+     Gabriela Rocha   | Lugar Secreto                                                | 2017 F3 estudio 
+     Gabriela Rocha   | Diz                                                          | 2019 F3 estudio 
+     Isaias Saad      | Vou Além                                                     | 2018 F3 estudio 
+     Isaias Saad      | Inexplicável Amor (Ao Vivo)                                  | 2019 F3 ao_vivo 
+     Oficina G3       | O Tempo                                                      | 2000 F1 estudio 
+     Thalles Roberto  | Arde Outra Vez                                               | 2009 F2 estudio 
+     Thalles Roberto  | Deus da Minha Vida                                           | 2009 F2 estudio 
+     Thalles Roberto  | Nada Além de Ti (feat. Gabriela Rocha) [Ao Vivo]             | 2013 F2 ao_vivo 
+
+Testes de associação (acústico 31):
+  [agrupamento × fase] n=123 (sem ruído) | χ²=34.20, gl=18, p assintótico=0.0119, p permutação=0.0090 | V de Cramér=0.373 | células com esperado<5: 73%
+  [agrupamento × artista] n=123 (sem ruído) | χ²=251.34, gl=144, p assintótico=0.0000, p permutação=0.0001 | V de Cramér=0.476 | células com esperado<5: 100%
+  [agrupamento × gravação] n=123 (sem ruído) | χ²=50.66, gl=27, p assintótico=0.0038, p permutação=0.0121 | V de Cramér=0.371 | células com esperado<5: 78%
+  [agrupamento × fase (núcleo: sem infantil/playback/suspeitas)] n=101 (sem ruído) | χ²=26.72, gl=18, p assintótico=0.0843, p permutação=0.0743 | V de Cramér=0.364 | células com esperado<5: 80%
+
+Médias dos descritores por agrupamento:
+         tempo_bpm  centroid   rms   zcr   n
+cluster                                     
+-1          120.48   1823.25  0.15  0.08  39
+ 0          123.74   2099.30  0.13  0.09  28
+ 1          118.20   2105.85  0.22  0.08  22
+ 2           93.67   1428.13  0.08  0.06   7
+ 3          133.92   2508.81  0.27  0.11  16
+ 4           98.72   2355.20  0.20  0.09  11
+ 5          120.09   1902.17  0.12  0.08  10
+ 6          150.41   2284.45  0.16  0.09   8
+ 7          124.65   1878.27  0.07  0.08   5
+ 8          121.29   1715.07  0.20  0.05   7
+ 9           98.00   1707.84  0.07  0.07   9
+
+==============================================================================
+4.4.1b PADRÕES ACÚSTICOS — AST (N = 162)
+==============================================================================
+
+PCA — variância acumulada (AST):
+     2 componentes: 23.2%
+     3 componentes: 30.1%
+     5 componentes: 42.2%
+    10 componentes: 57.7%
+    20 componentes: 72.1%
+    50 componentes: 88.3%
+   100 componentes: 97.0%
+  90% em 57 componentes | 95% em 83 componentes | 2D 23.2% | 3D 30.1%
+Confiabilidade (trustworthiness, k=10) UMAP AST: 0.914
+
+Varredura do eps (AST), min_samples = 5:
+ eps  agrupamentos  ruido  ruido_pct  maior
+0.20             3    138       85.2     10
+0.22             7    117       72.2     11
+0.24             8    110       67.9     12
+0.26             8     97       59.9     12
+0.28            10     81       50.0     12
+0.30            11     71       43.8     13
+0.32            11     66       40.7     13
+0.34            14     44       27.2     15
+0.36            13     42       25.9     20
+0.38            11     38       23.5     20
+0.40            12     28       17.3     20
+0.42            11     22       13.6     22
+0.44            11     12        7.4     22
+0.46             9      6        3.7     43
+0.48             7      5        3.1     43
+0.50             6      4        2.5     50
+0.52             6      3        1.9     50
+0.54             6      3        1.9     50
+0.56             5      3        1.9     50
+0.58             4      3        1.9     87
+0.60             4      2        1.2     88
+0.62             4      2        1.2     88
+0.64             4      2        1.2     88
+0.66             4      2        1.2     88
+0.68             4      2        1.2     88
+0.70             4      2        1.2     88
+0.72             4      2        1.2     88
+0.74             3      2        1.2     88
+0.76             3      1        0.6     89
+0.78             3      1        0.6     89
+0.80             3      1        0.6     89
+0.82             3      0        0.0     90
+0.84             3      0        0.0     90
+0.86             2      0        0.0    150
+0.88             2      0        0.0    150
+0.90             2      0        0.0    150
+0.92             2      0        0.0    150
+0.94             2      0        0.0    150
+0.96             2      0        0.0    150
+0.98             2      0        0.0    150
+1.00             2      0        0.0    150
+1.02             2      0        0.0    150
+1.04             2      0        0.0    150
+1.06             2      0        0.0    150
+1.08             2      0        0.0    150
+1.10             2      0        0.0    150
+1.12             2      0        0.0    150
+1.14             2      0        0.0    150
+1.16             2      0        0.0    150
+1.18             2      0        0.0    150
+1.20             2      0        0.0    150
+
+>>> eps adotado (AST) = 0.34 [regra: ruído ≤ 30% e maior agrupamento ≤ 60%, máximo de agrupamentos] -> 14 agrupamentos, 44 ruído
+>>> Silhouette (AST, no espaço UMAP, sem ruído): 0.615
+
+Agrupamento × fase (AST):
+fase     F1  F2  F3  All
+cluster                 
+-1        8  17  19   44
+0         2   9   1   12
+1         1   2   7   10
+2         1   4   5   10
+3         3   2   1    6
+4         3   5   2   10
+5         7   2   2   11
+6         2   5   8   15
+7         6   2   1    9
+8         0   1   4    5
+9         2   2   1    5
+10        0   5   0    5
+11        0   1   6    7
+12        0   0   7    7
+13        0   2   4    6
+All      35  59  68  162
+
+Agrupamento × condição de gravação (AST):
+versao_t  acustico  ao_vivo  estudio  playback
+cluster                                       
+-1               1       13       30         0
+ 0               0        5        7         0
+ 1               0        1        9         0
+ 2               0        4        6         0
+ 3               0        6        0         0
+ 4               0        1        9         0
+ 5               0        1        7         3
+ 6               1        5        9         0
+ 7               0        1        8         0
+ 8               0        3        2         0
+ 9               0        2        3         0
+ 10              0        0        5         0
+ 11              0        2        5         0
+ 12              0        2        5         0
+ 13              0        2        4         0
+
+Proporção de cada fase por agrupamento (AST):
+fase        F1     F2     F3
+cluster                     
+-1       0.182  0.386  0.432
+0        0.167  0.750  0.083
+1        0.100  0.200  0.700
+2        0.100  0.400  0.500
+3        0.500  0.333  0.167
+4        0.300  0.500  0.200
+5        0.636  0.182  0.182
+6        0.133  0.333  0.533
+7        0.667  0.222  0.111
+8        0.000  0.200  0.800
+9        0.400  0.400  0.200
+10       0.000  1.000  0.000
+11       0.000  0.143  0.857
+12       0.000  0.000  1.000
+13       0.000  0.333  0.667
+corpus   0.216  0.364  0.420
+
+Conteúdo dos agrupamentos (AST) — [I]=infantil [P]=playback [S]=letra suspeita:
+
+--- RUÍDO (n=44) | fases {'F1': 8, 'F2': 17, 'F3': 19} | artista mais frequente: Renascer Praise (6/44) | anos 2000–2026
+     Anderson Freire  | Raridade                                                     | 2013 F2 estudio 
+     Anderson Freire  | Acalma o Meu Coração                                         | 2013 F2 estudio 
+     Anderson Freire  | A Glória é Tua                                               | 2018 F3 estudio [S]
+     Bruna Karla      | Deixar a Lágrima Rolar                                       | 2012 F2 estudio 
+     Bruna Karla      | Acima da Média                                               | 2012 F2 estudio 
+     Bruna Karla      | Jamais Deixarei Você                                         | 2012 F2 estudio [S]
+     Bruna Karla      | Cicatrizes                                                   | 2014 F2 estudio 
+     Bruna Karla      | Tudo é Possível                                              | 2019 F3 estudio 
+     Casa Worship     | Eu Te Vejo Em Tudo                                           | 2019 F3 estudio 
+     Diante do Trono  | Eis-me Aqui                                                  | 2004 F1 estudio 
+     Diante do Trono  | Digno É o Cordeiro (Ao Vivo)                                 | 2009 F2 ao_vivo 
+     Fernandinho      | Todas As Coisas (Ao Vivo)                                    | 2009 F2 ao_vivo 
+     Fernandinho      | Uma Coisa Peço Ao Senhor (Ao Vivo)                          | 2012 F2 ao_vivo [S]
+     Fernandinho      | Nada Além do Sangue (feat. Paula Santos) [Acústico]         | 2014 F2 acustico 
+     Fernandinho      | Deus Não Está Morto                                        | 2018 F3 estudio 
+     Gabriela Rocha   | Teu Santo Nome                                               | 2014 F2 estudio 
+     Gabriela Rocha   | Ninguém Explica Deus (feat. Gabriela Rocha)                  | 2015 F2 estudio 
+     Gabriela Rocha   | Atos 2                                                       | 2016 F2 estudio 
+     Gabriela Rocha   | Me Atraiu (Ao Vivo)                                          | 2023 F3 ao_vivo 
+     Isadora Pompeo   | Hey, Pai (feat. Marcela Tais) [Ao Vivo]                      | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Oi, Jesus                                                    | 2017 F3 estudio 
+     Isadora Pompeo   | Ovelhinha (Ao Vivo)                                          | 2024 F3 ao_vivo 
+     Isadora Pompeo   | Aliança (Ao Vivo)                                            | 2024 F3 ao_vivo 
+     Isaias Saad      | Ousado Amor                                                  | 2018 F3 estudio 
+     Isaias Saad      | Vou Além                                                     | 2018 F3 estudio 
+     Isaias Saad      | Ruja o Leão / Que Se Abram os Céus (Ao Vivo)                 | 2021 F3 ao_vivo 
+     Isaias Saad      | Deus de Detalhes                                             | 2026 F3 estudio 
+     Julliany Souza   | Me Derramar                                                  | 2022 F3 estudio 
+     Julliany Souza   | Canção Que Não Envelhece                                     | 2024 F3 estudio 
+     Oficina G3       | O Tempo                                                      | 2000 F1 estudio 
+     Oficina G3       | Além do Que os Olhos Podem Ver                               | 2006 F1 estudio 
+     Oficina G3       | Meus Próprios Meios                                          | 2008 F1 estudio 
+     Renascer Praise  | Eu me Rendo                                                  | 2006 F1 estudio 
+     Renascer Praise  | Andando Sóbre as Águas (Ao vivo)                             | 2006 F1 ao_vivo 
+     Renascer Praise  | Nada Se Compara (Ao Vivo)                                    | 2012 F2 ao_vivo 
+     Renascer Praise  | Restitui (Live)                                              | 2013 F2 ao_vivo 
+     Renascer Praise  | Plano Melhor (Ao Vivo)                                       | 2017 F3 ao_vivo 
+     Renascer Praise  | Escape                                                       | 2023 F3 estudio 
+     Thalles Roberto  | Eu Escolho Deus (Ao Vivo)                                    | 2013 F2 ao_vivo [S]
+     Thalles Roberto  | Mesmo Sem Entender                                           | 2019 F3 estudio [S]
+     Thalles Roberto  | Escolho Deus                                                 | 2020 F3 estudio [S]
+     Voz da Verdade   | Projeto no Deserto                                           | 2002 F1 estudio 
+     Voz da Verdade   | Além Do Rio Azul                                             | 2007 F1 estudio 
+     Voz da Verdade   | Um Novo Ser (feat. Voz da Verdade)                           | 2010 F2 estudio 
+
+--- Agrupamento 0 (n=12) | fases {'F1': 2, 'F2': 9, 'F3': 1} | artista mais frequente: Anderson Freire (5/12) | anos 2000–2019
+     Aline Barros     | Sonda-me, Usa-me (Ao Vivo)                                   | 2004 F1 ao_vivo [S]
+     Aline Barros     | Ressuscita-me (Ao Vivo)                                      | 2011 F2 ao_vivo 
+     Anderson Freire  | Efésios 6                                                    | 2014 F2 estudio 
+     Anderson Freire  | Coração Valente                                              | 2014 F2 estudio [S]
+     Anderson Freire  | Canção do Céu                                                | 2014 F2 estudio 
+     Anderson Freire  | O Mapa do Tesouro (feat. Gisele Nascimento)                  | 2014 F2 estudio 
+     Anderson Freire  | Primeira Essência (Jardim Particular) [feat. Irmaos Freire]  | 2014 F2 estudio 
+     Bruna Karla      | Deus Vem Me Socorrer (Ao Vivo)                               | 2011 F2 ao_vivo 
+     Casa Worship     | O Céu É O Meu Lugar                                          | 2019 F3 estudio 
+     Diante do Trono  | O Cheiro das Águas (Ao Vivo)                                 | 2000 F1 ao_vivo 
+     Fernanda Brum    | Não é Tarde (feat. Fernanda Brum)                            | 2014 F2 estudio 
+     Thalles Roberto  | Escrita pelo Dedo de Deus (Ao Vivo)                          | 2013 F2 ao_vivo 
+
+--- Agrupamento 1 (n=10) | fases {'F1': 1, 'F2': 2, 'F3': 7} | artista mais frequente: Aline Barros (7/10) | anos 2008–2026
+     Aline Barros     | Sabão Animado                                                | 2026 F3 estudio [I]
+     Aline Barros     | Pedro, Tiago E João                                          | 2026 F3 estudio [I]
+     Aline Barros     | Homenzinho Torto                                             | 2026 F3 estudio [I]
+     Aline Barros     | Dança do Pinguim                                             | 2026 F3 estudio [I]
+     Aline Barros     | Dança Do Canguru                                             | 2026 F3 estudio [I]
+     Aline Barros     | Chévere                                                      | 2026 F3 estudio [I]
+     Aline Barros     | Cabeça, Ombro, Joelho e Pé                                   | 2026 F3 estudio [I]
+     Renascer Praise  | 1000 Graus (Live)                                            | 2013 F2 ao_vivo 
+     Thalles Roberto  | Filho Meu                                                    | 2013 F2 estudio 
+     Trazendo a Arca  | Já Posso Suportar (feat. Trazendo a Arca)                    | 2008 F1 estudio 
+
+--- Agrupamento 2 (n=10) | fases {'F1': 1, 'F2': 4, 'F3': 5} | artista mais frequente: Isadora Pompeo (3/10) | anos 2006–2026
+     Aline Barros     | Estou Seguindo A Jesus Cristo                                | 2026 F3 estudio [I]
+     Diante do Trono  | Me Ama (Live)                                                | 2011 F2 ao_vivo 
+     Fernandinho      | A Alegria do Senhor (Ao Vivo)                                | 2012 F2 ao_vivo 
+     Fernandinho      | Galileu (Ao Vivo)                                            | 2015 F2 ao_vivo 
+     Isadora Pompeo   | Eu Sei Que Vem (Ao Vivo)                                     | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Seja Forte                                                   | 2020 F3 estudio 
+     Isadora Pompeo   | Bênçãos Que Não Têm Fim (Counting My Blessings)              | 2023 F3 estudio 
+     Isaias Saad      | Bondade de Deus (En Vivo)                                    | 2022 F3 estudio 
+     Oficina G3       | João                                                         | 2016 F2 estudio 
+     Trazendo a Arca  | Trazendo A Arca                                              | 2006 F1 estudio 
+
+--- Agrupamento 3 (n=6) | fases {'F1': 3, 'F2': 2, 'F3': 1} | artista mais frequente: Diante do Trono (3/6) | anos 2001–2017
+     Diante do Trono  | Preciso de Ti (Ao Vivo)                                      | 2001 F1 ao_vivo 
+     Diante do Trono  | Coração Igual ao Teu (Ao Vivo)                               | 2001 F1 ao_vivo 
+     Diante do Trono  | Quero Subir (Ao Vivo)                                        | 2001 F1 ao_vivo 
+     Fernandinho      | Caia Fogo (Ao Vivo)                                          | 2012 F2 ao_vivo 
+     Isadora Pompeo   | Toca em Mim de Novo (Ao Vivo)                                | 2017 F3 ao_vivo 
+     Renascer Praise  | Novo Dia, Novo Tempo (Ao Vivo)                               | 2012 F2 ao_vivo 
+
+--- Agrupamento 4 (n=10) | fases {'F1': 3, 'F2': 5, 'F3': 2} | artista mais frequente: Fernanda Brum (4/10) | anos 2000–2019
+     Bruna Karla      | Quando Eu Chorar                                             | 2009 F2 estudio [S]
+     Cassiane         | A Carta                                                      | 2015 F2 estudio 
+     Cassiane         | O Leão e o Cordeiro                                          | 2018 F3 estudio [S]
+     Diante do Trono  | Águas Purificadoras (Ao Vivo)                                | 2000 F1 ao_vivo 
+     Fernanda Brum    | Amo o Senhor                                                 | 2002 F1 estudio 
+     Fernanda Brum    | Cura-me                                                      | 2008 F1 estudio 
+     Fernanda Brum    | A Tua Glória Faz                                             | 2010 F2 estudio 
+     Fernanda Brum    | O Que Sua Glória Fez Comigo                                  | 2015 F2 estudio [S]
+     Gabriela Rocha   | Diz                                                          | 2019 F3 estudio 
+     Oficina G3       | Aos Pés da Cruz                                              | 2013 F2 estudio 
+
+--- Agrupamento 5 (n=11) | fases {'F1': 7, 'F2': 2, 'F3': 2} | artista mais frequente: Cassiane (4/11) | anos 2001–2022
+     Anderson Freire  | A Igreja Vem                                                 | 2013 F2 estudio 
+     Bruna Karla      | Que Bom Você Chegou                                          | 2009 F2 estudio [S]
+     Cassiane         | 500 Graus                                                    | 2001 F1 estudio 
+     Cassiane         | Minha Bênção                                                 | 2001 F1 estudio 
+     Cassiane         | A Cura                                                       | 2003 F1 estudio 
+     Cassiane         | Hino da Vitória (Playback)                                   | 2007 F1 playback [P]
+     Diante do Trono  | Diante do Trono (Ao Vivo)                                    | 2007 F1 ao_vivo 
+     Voz da Verdade   | Escudo                                                       | 2007 F1 estudio 
+     Voz da Verdade   | Sou Um Milagre                                               | 2007 F1 estudio 
+     Voz da Verdade   | Espelho (Playback)                                           | 2021 F3 playback [P]
+     Voz da Verdade   | O Escudo (Playback)                                          | 2022 F3 playback [P]
+
+--- Agrupamento 6 (n=15) | fases {'F1': 2, 'F2': 5, 'F3': 8} | artista mais frequente: Trazendo a Arca (4/15) | anos 2006–2023
+     Casa Worship     | Cruz (feat. Casa Worship)                                    | 2019 F3 estudio 
+     Casa Worship     | Yeshua                                                       | 2020 F3 estudio 
+     Cassiane         | Amigo Espírito Santo                                         | 2011 F2 estudio 
+     Diante do Trono  | Canção do Apocalipse (Live)                                  | 2010 F2 ao_vivo 
+     Fernanda Brum    | Eu Vou Abrir o Meu Coração (feat. Fernanda Brum) [Acústico | 2014 F2 acustico [S]
+     Fernanda Brum    | Onde o Fogo Não Apaga (Ao Vivo)                              | 2023 F3 ao_vivo 
+     Fernanda Brum    | Romanos 8:26 (Ao Vivo)                                       | 2023 F3 ao_vivo 
+     Gabriela Rocha   | Creio Que Tu És a Cura                                       | 2021 F3 estudio 
+     Julliany Souza   | Como Na Primeira Vez + Eu Navegarei                          | 2022 F3 estudio [S]
+     Renascer Praise  | Há um Lugar (Ao vivo)                                        | 2006 F1 ao_vivo [S]
+     Renascer Praise  | Pelo Sangue (Ao Vivo)                                        | 2012 F2 ao_vivo [S]
+     Trazendo a Arca  | Olha Pra Mim                                                 | 2006 F1 estudio 
+     Trazendo a Arca  | Deus de Promessas                                            | 2012 F2 estudio 
+     Trazendo a Arca  | Lembra Senhor                                                | 2020 F3 estudio 
+     Trazendo a Arca  | Sobre as Águas                                               | 2020 F3 estudio [S]
+
+--- Agrupamento 7 (n=9) | fases {'F1': 6, 'F2': 2, 'F3': 1} | artista mais frequente: Voz da Verdade (3/9) | anos 2000–2022
+     Fernanda Brum    | Espírito Santo                                               | 2002 F1 estudio 
+     Fernanda Brum    | Liberta-me                                                   | 2012 F2 estudio 
+     Gabriela Rocha   | Hino da Vitória                                              | 2022 F3 estudio 
+     Oficina G3       | Perfeito Amor                                                | 2000 F1 estudio 
+     Oficina G3       | Incondicional                                                | 2008 F1 estudio 
+     Thalles Roberto  | Nada Além de Ti (feat. Gabriela Rocha) [Ao Vivo]             | 2013 F2 ao_vivo 
+     Voz da Verdade   | Voz da Verdade                                               | 2001 F1 estudio 
+     Voz da Verdade   | Pra Que                                                      | 2002 F1 estudio 
+     Voz da Verdade   | Renova - Me                                                  | 2007 F1 estudio 
+
+--- Agrupamento 8 (n=5) | fases {'F1': 0, 'F2': 1, 'F3': 4} | artista mais frequente: Fernandinho (1/5) | anos 2009–2024
+     Casa Worship     | Sinto Fluir (Ao Vivo)                                        | 2019 F3 ao_vivo 
+     Fernandinho      | Grandes Coisas (Ao Vivo)                                     | 2009 F2 ao_vivo 
+     Isadora Pompeo   | Eu Tenho Você                                                | 2021 F3 estudio 
+     Isaias Saad      | Estou Aqui (feat. Luma Elpidio)                              | 2018 F3 estudio 
+     Julliany Souza   | Lindo Momento (Ao Vivo)                                      | 2024 F3 ao_vivo 
+
+--- Agrupamento 9 (n=5) | fases {'F1': 2, 'F2': 2, 'F3': 1} | artista mais frequente: Trazendo a Arca (2/5) | anos 2006–2017
+     Fernandinho      | Ainda Que a Figueira (Ao Vivo)                               | 2009 F2 ao_vivo 
+     Thalles Roberto  | Pai Eu Não Confio em Mim                                     | 2013 F2 estudio 
+     Thalles Roberto  | A Resposta                                                   | 2017 F3 estudio 
+     Trazendo a Arca  | Tua Graça Me Basta                                           | 2006 F1 estudio 
+     Trazendo a Arca  | Marca da Promessa (Ao Vivo)                                  | 2007 F1 ao_vivo 
+
+--- Agrupamento 10 (n=5) | fases {'F1': 0, 'F2': 5, 'F3': 0} | artista mais frequente: Oficina G3 (3/5) | anos 2009–2013
+     Oficina G3       | Água Viva                                                    | 2013 F2 estudio 
+     Oficina G3       | Lágrimas (feat. Leonardo Gonçalves)                          | 2013 F2 estudio 
+     Oficina G3       | Encontro (feat. Roberto Diamanso)                            | 2013 F2 estudio 
+     Thalles Roberto  | Arde Outra Vez                                               | 2009 F2 estudio 
+     Thalles Roberto  | Deus da Minha Vida                                           | 2009 F2 estudio 
+
+--- Agrupamento 11 (n=7) | fases {'F1': 0, 'F2': 1, 'F3': 6} | artista mais frequente: Isaias Saad (3/7) | anos 2009–2020
+     Bruna Karla      | Sou Humano                                                   | 2009 F2 estudio 
+     Cassiane         | Todavia Me Alegrarei - Drive In                              | 2020 F3 estudio 
+     Gabriela Rocha   | Lugar Secreto                                                | 2017 F3 estudio 
+     Gabriela Rocha   | Eu Navegarei                                                 | 2018 F3 estudio 
+     Isaias Saad      | Espírito Vem (feat. Juliano Son)                             | 2018 F3 estudio 
+     Isaias Saad      | Enche - Me (Ao Vivo)                                         | 2019 F3 ao_vivo 
+     Isaias Saad      | Inexplicável Amor (Ao Vivo)                                  | 2019 F3 ao_vivo 
+
+--- Agrupamento 12 (n=7) | fases {'F1': 0, 'F2': 0, 'F3': 7} | artista mais frequente: Julliany Souza (4/7) | anos 2017–2026
+     Gabriela Rocha   | Os Sonhos de Deus                                            | 2022 F3 estudio 
+     Isadora Pompeo   | Minha Morada (Ao Vivo)                                       | 2017 F3 ao_vivo 
+     Isaias Saad      | Seu Amor                                                     | 2019 F3 estudio 
+     Julliany Souza   | Tudo Sobre Ele                                               | 2024 F3 estudio 
+     Julliany Souza   | Quem É Esse? (Ao Vivo)                                       | 2025 F3 ao_vivo 
+     Julliany Souza   | Eu e Minha Casa                                              | 2025 F3 estudio [S]
+     Julliany Souza   | AH, JESUS / CORAÇÃO IGUAL AO TEU                             | 2026 F3 estudio 
+
+--- Agrupamento 13 (n=6) | fases {'F1': 0, 'F2': 2, 'F3': 4} | artista mais frequente: Casa Worship (4/6) | anos 2012–2019
+     Casa Worship     | A Casa É Sua (Ao Vivo)                                       | 2019 F3 ao_vivo 
+     Casa Worship     | Era Eu                                                       | 2019 F3 estudio 
+     Casa Worship     | Atraídos Pelo Fogo                                           | 2019 F3 estudio 
+     Casa Worship     | Vento Impetuoso                                              | 2019 F3 estudio 
+     Cassiane         | Com Muito Louvor                                             | 2014 F2 estudio 
+     Fernandinho      | O Hino (Ao Vivo)                                             | 2012 F2 ao_vivo 
+
+Testes de associação (AST):
+  [agrupamento × fase] n=118 (sem ruído) | χ²=70.65, gl=26, p assintótico=0.0000, p permutação=0.0001 | V de Cramér=0.547 | células com esperado<5: 95%
+  [agrupamento × artista] n=118 (sem ruído) | χ²=451.95, gl=208, p assintótico=0.0000, p permutação=0.0001 | V de Cramér=0.543 | células com esperado<5: 100%
+  [agrupamento × gravação] n=118 (sem ruído) | χ²=63.56, gl=39, p assintótico=0.0078, p permutação=0.0103 | V de Cramér=0.424 | células com esperado<5: 88%
+  [agrupamento × fase (núcleo: sem infantil/playback/suspeitas)] n=95 (sem ruído) | χ²=72.80, gl=26, p assintótico=0.0000, p permutação=0.0001 | V de Cramér=0.619 | células com esperado<5: 100%
+
+==============================================================================
+4.4.2 PADRÕES TEXTUAIS — BERTimbau (N = 162)
+==============================================================================
+
+PCA — variância acumulada (textual):
+     2 componentes: 15.1%
+     3 componentes: 21.2%
+     5 componentes: 31.0%
+    10 componentes: 44.6%
+    20 componentes: 60.5%
+    50 componentes: 82.9%
+   100 componentes: 96.0%
+  90% em 70 componentes | 95% em 93 componentes | 2D 15.1% | 3D 21.2%
+Confiabilidade (trustworthiness, k=10) UMAP texto: 0.769
+
+Varredura do eps (textual), min_samples = 5:
+ eps  agrupamentos  ruido  ruido_pct  maior
+0.20             1    157       96.9      5
+0.22             2    152       93.8      5
+0.24             4    140       86.4      7
+0.26             4    138       85.2      7
+0.28             6    126       77.8      8
+0.30             6    125       77.2      9
+0.32            10     95       58.6     10
+0.34            11     80       49.4     13
+0.36            11     60       37.0     17
+0.38            11     46       28.4     22
+0.40             8     40       24.7     38
+0.42            10     23       14.2     38
+0.44             6     18       11.1     43
+0.46             6     16        9.9     45
+0.48             6     12        7.4     47
+0.50             5      8        4.9     47
+0.52             3      7        4.3     99
+0.54             1      6        3.7    156
+0.56             1      2        1.2    160
+0.58             1      1        0.6    161
+0.60             1      1        0.6    161
+0.62             1      0        0.0    162
+0.64             1      0        0.0    162
+0.66             1      0        0.0    162
+0.68             1      0        0.0    162
+0.70             1      0        0.0    162
+0.72             1      0        0.0    162
+0.74             1      0        0.0    162
+0.76             1      0        0.0    162
+0.78             1      0        0.0    162
+0.80             1      0        0.0    162
+0.82             1      0        0.0    162
+0.84             1      0        0.0    162
+0.86             1      0        0.0    162
+0.88             1      0        0.0    162
+0.90             1      0        0.0    162
+0.92             1      0        0.0    162
+0.94             1      0        0.0    162
+0.96             1      0        0.0    162
+0.98             1      0        0.0    162
+1.00             1      0        0.0    162
+1.02             1      0        0.0    162
+1.04             1      0        0.0    162
+1.06             1      0        0.0    162
+1.08             1      0        0.0    162
+1.10             1      0        0.0    162
+1.12             1      0        0.0    162
+1.14             1      0        0.0    162
+1.16             1      0        0.0    162
+1.18             1      0        0.0    162
+1.20             1      0        0.0    162
+
+>>> eps adotado (textual) = 0.38 [regra: ruído ≤ 30% e maior agrupamento ≤ 60%, máximo de agrupamentos] -> 11 agrupamentos, 46 ruído
+>>> Silhouette (textual, no espaço UMAP, sem ruído): 0.396
+
+Agrupamento × fase (textual):
+fase     F1  F2  F3  All
+cluster                 
+-1       11  20  15   46
+0         0   1   4    5
+1         8   8   6   22
+2         6   7   6   19
+3         0   6  12   18
+4         4   6   1   11
+5         0   3   4    7
+6         1   5   8   14
+7         2   1   3    6
+8         0   1   6    7
+9         2   1   1    4
+10        1   0   2    3
+All      35  59  68  162
+
+Agrupamento × condição de gravação (textual):
+versao_t  acustico  ao_vivo  estudio  playback
+cluster                                       
+-1               1       14       31         0
+ 0               0        0        5         0
+ 1               1        3       17         1
+ 2               0        7       12         0
+ 3               0        6       12         0
+ 4               0        2        8         1
+ 5               0        3        4         0
+ 6               0        6        8         0
+ 7               0        2        3         1
+ 8               0        2        5         0
+ 9               0        2        2         0
+ 10              0        1        2         0
+
+Proporção de cada fase por agrupamento (textual):
+fase        F1     F2     F3
+cluster                     
+-1       0.239  0.435  0.326
+0        0.000  0.200  0.800
+1        0.364  0.364  0.273
+2        0.316  0.368  0.316
+3        0.000  0.333  0.667
+4        0.364  0.545  0.091
+5        0.000  0.429  0.571
+6        0.071  0.357  0.571
+7        0.333  0.167  0.500
+8        0.000  0.143  0.857
+9        0.500  0.250  0.250
+10       0.333  0.000  0.667
+corpus   0.216  0.364  0.420
+
+Conteúdo dos agrupamentos (textual) — [I]=infantil [P]=playback [S]=letra suspeita:
+
+--- RUÍDO (n=46) | fases {'F1': 11, 'F2': 20, 'F3': 15} | artista mais frequente: Aline Barros (5/46) | anos 2000–2026
+     Aline Barros     | Sonda-me, Usa-me (Ao Vivo)                                   | 2004 F1 ao_vivo [S]
+     Aline Barros     | Ressuscita-me (Ao Vivo)                                      | 2011 F2 ao_vivo 
+     Aline Barros     | Sabão Animado                                                | 2026 F3 estudio [I]
+     Aline Barros     | Estou Seguindo A Jesus Cristo                                | 2026 F3 estudio [I]
+     Aline Barros     | Chévere                                                      | 2026 F3 estudio [I]
+     Anderson Freire  | Raridade                                                     | 2013 F2 estudio 
+     Anderson Freire  | Acalma o Meu Coração                                         | 2013 F2 estudio 
+     Anderson Freire  | Coração Valente                                              | 2014 F2 estudio [S]
+     Anderson Freire  | O Mapa do Tesouro (feat. Gisele Nascimento)                  | 2014 F2 estudio 
+     Bruna Karla      | Deixar a Lágrima Rolar                                       | 2012 F2 estudio 
+     Bruna Karla      | Acima da Média                                               | 2012 F2 estudio 
+     Casa Worship     | O Céu É O Meu Lugar                                          | 2019 F3 estudio 
+     Cassiane         | A Carta                                                      | 2015 F2 estudio 
+     Cassiane         | Todavia Me Alegrarei - Drive In                              | 2020 F3 estudio 
+     Diante do Trono  | Águas Purificadoras (Ao Vivo)                                | 2000 F1 ao_vivo 
+     Diante do Trono  | O Cheiro das Águas (Ao Vivo)                                 | 2000 F1 ao_vivo 
+     Diante do Trono  | Coração Igual ao Teu (Ao Vivo)                               | 2001 F1 ao_vivo 
+     Fernanda Brum    | Liberta-me                                                   | 2012 F2 estudio 
+     Fernandinho      | Ainda Que a Figueira (Ao Vivo)                               | 2009 F2 ao_vivo 
+     Fernandinho      | A Alegria do Senhor (Ao Vivo)                                | 2012 F2 ao_vivo 
+     Fernandinho      | Nada Além do Sangue (feat. Paula Santos) [Acústico]         | 2014 F2 acustico 
+     Gabriela Rocha   | Ninguém Explica Deus (feat. Gabriela Rocha)                  | 2015 F2 estudio 
+     Gabriela Rocha   | Os Sonhos de Deus                                            | 2022 F3 estudio 
+     Gabriela Rocha   | Hino da Vitória                                              | 2022 F3 estudio 
+     Isadora Pompeo   | Minha Morada (Ao Vivo)                                       | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Toca em Mim de Novo (Ao Vivo)                                | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Oi, Jesus                                                    | 2017 F3 estudio 
+     Isadora Pompeo   | Bênçãos Que Não Têm Fim (Counting My Blessings)              | 2023 F3 estudio 
+     Isaias Saad      | Ousado Amor                                                  | 2018 F3 estudio 
+     Isaias Saad      | Vou Além                                                     | 2018 F3 estudio 
+     Julliany Souza   | Quem É Esse? (Ao Vivo)                                       | 2025 F3 ao_vivo 
+     Julliany Souza   | AH, JESUS / CORAÇÃO IGUAL AO TEU                             | 2026 F3 estudio 
+     Oficina G3       | Meus Próprios Meios                                          | 2008 F1 estudio 
+     Oficina G3       | Água Viva                                                    | 2013 F2 estudio 
+     Oficina G3       | Lágrimas (feat. Leonardo Gonçalves)                          | 2013 F2 estudio 
+     Oficina G3       | João                                                         | 2016 F2 estudio 
+     Renascer Praise  | Eu me Rendo                                                  | 2006 F1 estudio 
+     Renascer Praise  | Andando Sóbre as Águas (Ao vivo)                             | 2006 F1 ao_vivo 
+     Renascer Praise  | Pelo Sangue (Ao Vivo)                                        | 2012 F2 ao_vivo [S]
+     Renascer Praise  | Novo Dia, Novo Tempo (Ao Vivo)                               | 2012 F2 ao_vivo 
+     Renascer Praise  | Restitui (Live)                                              | 2013 F2 ao_vivo 
+     Thalles Roberto  | Deus da Minha Vida                                           | 2009 F2 estudio 
+     Trazendo a Arca  | Olha Pra Mim                                                 | 2006 F1 estudio 
+     Voz da Verdade   | Voz da Verdade                                               | 2001 F1 estudio 
+     Voz da Verdade   | Projeto no Deserto                                           | 2002 F1 estudio 
+     Voz da Verdade   | Além Do Rio Azul                                             | 2007 F1 estudio 
+
+--- Agrupamento 0 (n=5) | fases {'F1': 0, 'F2': 1, 'F3': 4} | artista mais frequente: Aline Barros (4/5) | anos 2013–2026
+     Aline Barros     | Pedro, Tiago E João                                          | 2026 F3 estudio [I]
+     Aline Barros     | Homenzinho Torto                                             | 2026 F3 estudio [I]
+     Aline Barros     | Dança do Pinguim                                             | 2026 F3 estudio [I]
+     Aline Barros     | Dança Do Canguru                                             | 2026 F3 estudio [I]
+     Thalles Roberto  | Filho Meu                                                    | 2013 F2 estudio 
+
+--- Agrupamento 1 (n=22) | fases {'F1': 8, 'F2': 8, 'F3': 6} | artista mais frequente: Oficina G3 (4/22) | anos 2000–2026
+     Aline Barros     | Cabeça, Ombro, Joelho e Pé                                   | 2026 F3 estudio [I]
+     Bruna Karla      | Quando Eu Chorar                                             | 2009 F2 estudio [S]
+     Bruna Karla      | Que Bom Você Chegou                                          | 2009 F2 estudio [S]
+     Bruna Karla      | Jamais Deixarei Você                                         | 2012 F2 estudio [S]
+     Casa Worship     | Sinto Fluir (Ao Vivo)                                        | 2019 F3 ao_vivo 
+     Cassiane         | Minha Bênção                                                 | 2001 F1 estudio 
+     Fernanda Brum    | Não é Tarde (feat. Fernanda Brum)                            | 2014 F2 estudio 
+     Fernanda Brum    | Eu Vou Abrir o Meu Coração (feat. Fernanda Brum) [Acústico | 2014 F2 acustico [S]
+     Isaias Saad      | Estou Aqui (feat. Luma Elpidio)                              | 2018 F3 estudio 
+     Julliany Souza   | Lindo Momento (Ao Vivo)                                      | 2024 F3 ao_vivo 
+     Oficina G3       | O Tempo                                                      | 2000 F1 estudio 
+     Oficina G3       | Além do Que os Olhos Podem Ver                               | 2006 F1 estudio 
+     Oficina G3       | Incondicional                                                | 2008 F1 estudio 
+     Oficina G3       | Encontro (feat. Roberto Diamanso)                            | 2013 F2 estudio 
+     Renascer Praise  | Plano Melhor (Ao Vivo)                                       | 2017 F3 ao_vivo 
+     Thalles Roberto  | Arde Outra Vez                                               | 2009 F2 estudio 
+     Trazendo a Arca  | Trazendo A Arca                                              | 2006 F1 estudio 
+     Trazendo a Arca  | Já Posso Suportar (feat. Trazendo a Arca)                    | 2008 F1 estudio 
+     Trazendo a Arca  | Deus de Promessas                                            | 2012 F2 estudio 
+     Voz da Verdade   | Pra Que                                                      | 2002 F1 estudio 
+     Voz da Verdade   | Escudo                                                       | 2007 F1 estudio 
+     Voz da Verdade   | O Escudo (Playback)                                          | 2022 F3 playback [P]
+
+--- Agrupamento 2 (n=19) | fases {'F1': 6, 'F2': 7, 'F3': 6} | artista mais frequente: Diante do Trono (3/19) | anos 2001–2023
+     Anderson Freire  | Primeira Essência (Jardim Particular) [feat. Irmaos Freire]  | 2014 F2 estudio 
+     Anderson Freire  | A Glória é Tua                                               | 2018 F3 estudio [S]
+     Cassiane         | Amigo Espírito Santo                                         | 2011 F2 estudio 
+     Diante do Trono  | Preciso de Ti (Ao Vivo)                                      | 2001 F1 ao_vivo 
+     Diante do Trono  | Quero Subir (Ao Vivo)                                        | 2001 F1 ao_vivo 
+     Diante do Trono  | Eis-me Aqui                                                  | 2004 F1 estudio 
+     Fernanda Brum    | Espírito Santo                                               | 2002 F1 estudio 
+     Fernanda Brum    | A Tua Glória Faz                                             | 2010 F2 estudio 
+     Fernanda Brum    | Onde o Fogo Não Apaga (Ao Vivo)                              | 2023 F3 ao_vivo 
+     Fernandinho      | Todas As Coisas (Ao Vivo)                                    | 2009 F2 ao_vivo 
+     Fernandinho      | Uma Coisa Peço Ao Senhor (Ao Vivo)                          | 2012 F2 ao_vivo [S]
+     Gabriela Rocha   | Teu Santo Nome                                               | 2014 F2 estudio 
+     Gabriela Rocha   | Lugar Secreto                                                | 2017 F3 estudio 
+     Isaias Saad      | Enche - Me (Ao Vivo)                                         | 2019 F3 ao_vivo 
+     Isaias Saad      | Bondade de Deus (En Vivo)                                    | 2022 F3 estudio 
+     Oficina G3       | Aos Pés da Cruz                                              | 2013 F2 estudio 
+     Renascer Praise  | Há um Lugar (Ao vivo)                                        | 2006 F1 ao_vivo [S]
+     Trazendo a Arca  | Tua Graça Me Basta                                           | 2006 F1 estudio 
+     Trazendo a Arca  | Sobre as Águas                                               | 2020 F3 estudio [S]
+
+--- Agrupamento 3 (n=18) | fases {'F1': 0, 'F2': 6, 'F3': 12} | artista mais frequente: Casa Worship (6/18) | anos 2009–2025
+     Anderson Freire  | Canção do Céu                                                | 2014 F2 estudio 
+     Casa Worship     | Eu Te Vejo Em Tudo                                           | 2019 F3 estudio 
+     Casa Worship     | A Casa É Sua (Ao Vivo)                                       | 2019 F3 ao_vivo 
+     Casa Worship     | Atraídos Pelo Fogo                                           | 2019 F3 estudio 
+     Casa Worship     | Vento Impetuoso                                              | 2019 F3 estudio 
+     Casa Worship     | Cruz (feat. Casa Worship)                                    | 2019 F3 estudio 
+     Casa Worship     | Yeshua                                                       | 2020 F3 estudio 
+     Cassiane         | O Leão e o Cordeiro                                          | 2018 F3 estudio [S]
+     Diante do Trono  | Digno É o Cordeiro (Ao Vivo)                                 | 2009 F2 ao_vivo 
+     Diante do Trono  | Canção do Apocalipse (Live)                                  | 2010 F2 ao_vivo 
+     Fernanda Brum    | Romanos 8:26 (Ao Vivo)                                       | 2023 F3 ao_vivo 
+     Fernandinho      | O Hino (Ao Vivo)                                             | 2012 F2 ao_vivo 
+     Fernandinho      | Galileu (Ao Vivo)                                            | 2015 F2 ao_vivo 
+     Gabriela Rocha   | Atos 2                                                       | 2016 F2 estudio 
+     Isaias Saad      | Espírito Vem (feat. Juliano Son)                             | 2018 F3 estudio 
+     Julliany Souza   | Como Na Primeira Vez + Eu Navegarei                          | 2022 F3 estudio [S]
+     Julliany Souza   | Tudo Sobre Ele                                               | 2024 F3 estudio 
+     Julliany Souza   | Eu e Minha Casa                                              | 2025 F3 estudio [S]
+
+--- Agrupamento 4 (n=11) | fases {'F1': 4, 'F2': 6, 'F3': 1} | artista mais frequente: Cassiane (4/11) | anos 2001–2023
+     Anderson Freire  | A Igreja Vem                                                 | 2013 F2 estudio 
+     Anderson Freire  | Efésios 6                                                    | 2014 F2 estudio 
+     Cassiane         | 500 Graus                                                    | 2001 F1 estudio 
+     Cassiane         | A Cura                                                       | 2003 F1 estudio 
+     Cassiane         | Hino da Vitória (Playback)                                   | 2007 F1 playback [P]
+     Cassiane         | Com Muito Louvor                                             | 2014 F2 estudio 
+     Fernanda Brum    | Amo o Senhor                                                 | 2002 F1 estudio 
+     Fernandinho      | Grandes Coisas (Ao Vivo)                                     | 2009 F2 ao_vivo 
+     Fernandinho      | Caia Fogo (Ao Vivo)                                          | 2012 F2 ao_vivo 
+     Renascer Praise  | Escape                                                       | 2023 F3 estudio 
+     Voz da Verdade   | Um Novo Ser (feat. Voz da Verdade)                           | 2010 F2 estudio 
+
+--- Agrupamento 5 (n=7) | fases {'F1': 0, 'F2': 3, 'F3': 4} | artista mais frequente: Renascer Praise (2/7) | anos 2012–2024
+     Fernanda Brum    | O Que Sua Glória Fez Comigo                                  | 2015 F2 estudio [S]
+     Fernandinho      | Deus Não Está Morto                                        | 2018 F3 estudio 
+     Gabriela Rocha   | Eu Navegarei                                                 | 2018 F3 estudio 
+     Isaias Saad      | Ruja o Leão / Que Se Abram os Céus (Ao Vivo)                 | 2021 F3 ao_vivo 
+     Julliany Souza   | Canção Que Não Envelhece                                     | 2024 F3 estudio 
+     Renascer Praise  | Nada Se Compara (Ao Vivo)                                    | 2012 F2 ao_vivo 
+     Renascer Praise  | 1000 Graus (Live)                                            | 2013 F2 ao_vivo 
+
+--- Agrupamento 6 (n=14) | fases {'F1': 1, 'F2': 5, 'F3': 8} | artista mais frequente: Thalles Roberto (7/14) | anos 2000–2020
+     Bruna Karla      | Tudo é Possível                                              | 2019 F3 estudio 
+     Diante do Trono  | Me Ama (Live)                                                | 2011 F2 ao_vivo 
+     Gabriela Rocha   | Diz                                                          | 2019 F3 estudio 
+     Isadora Pompeo   | Eu Sei Que Vem (Ao Vivo)                                     | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Seja Forte                                                   | 2020 F3 estudio 
+     Isaias Saad      | Inexplicável Amor (Ao Vivo)                                  | 2019 F3 ao_vivo 
+     Oficina G3       | Perfeito Amor                                                | 2000 F1 estudio 
+     Thalles Roberto  | Pai Eu Não Confio em Mim                                     | 2013 F2 estudio 
+     Thalles Roberto  | Eu Escolho Deus (Ao Vivo)                                    | 2013 F2 ao_vivo [S]
+     Thalles Roberto  | Escrita pelo Dedo de Deus (Ao Vivo)                          | 2013 F2 ao_vivo 
+     Thalles Roberto  | Nada Além de Ti (feat. Gabriela Rocha) [Ao Vivo]             | 2013 F2 ao_vivo 
+     Thalles Roberto  | A Resposta                                                   | 2017 F3 estudio 
+     Thalles Roberto  | Mesmo Sem Entender                                           | 2019 F3 estudio [S]
+     Thalles Roberto  | Escolho Deus                                                 | 2020 F3 estudio [S]
+
+--- Agrupamento 7 (n=6) | fases {'F1': 2, 'F2': 1, 'F3': 3} | artista mais frequente: Trazendo a Arca (2/6) | anos 2007–2024
+     Bruna Karla      | Sou Humano                                                   | 2009 F2 estudio 
+     Isadora Pompeo   | Aliança (Ao Vivo)                                            | 2024 F3 ao_vivo 
+     Trazendo a Arca  | Marca da Promessa (Ao Vivo)                                  | 2007 F1 ao_vivo 
+     Trazendo a Arca  | Lembra Senhor                                                | 2020 F3 estudio 
+     Voz da Verdade   | Sou Um Milagre                                               | 2007 F1 estudio 
+     Voz da Verdade   | Espelho (Playback)                                           | 2021 F3 playback [P]
+
+--- Agrupamento 8 (n=7) | fases {'F1': 0, 'F2': 1, 'F3': 6} | artista mais frequente: Isadora Pompeo (3/7) | anos 2014–2026
+     Bruna Karla      | Cicatrizes                                                   | 2014 F2 estudio 
+     Casa Worship     | Era Eu                                                       | 2019 F3 estudio 
+     Isadora Pompeo   | Hey, Pai (feat. Marcela Tais) [Ao Vivo]                      | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Eu Tenho Você                                                | 2021 F3 estudio 
+     Isadora Pompeo   | Ovelhinha (Ao Vivo)                                          | 2024 F3 ao_vivo 
+     Isaias Saad      | Seu Amor                                                     | 2019 F3 estudio 
+     Isaias Saad      | Deus de Detalhes                                             | 2026 F3 estudio 
+
+--- Agrupamento 9 (n=4) | fases {'F1': 2, 'F2': 1, 'F3': 1} | artista mais frequente: Fernanda Brum (1/4) | anos 2007–2023
+     Bruna Karla      | Deus Vem Me Socorrer (Ao Vivo)                               | 2011 F2 ao_vivo 
+     Fernanda Brum    | Cura-me                                                      | 2008 F1 estudio 
+     Gabriela Rocha   | Me Atraiu (Ao Vivo)                                          | 2023 F3 ao_vivo 
+     Voz da Verdade   | Renova - Me                                                  | 2007 F1 estudio 
+
+--- Agrupamento 10 (n=3) | fases {'F1': 1, 'F2': 0, 'F3': 2} | artista mais frequente: Diante do Trono (1/3) | anos 2007–2022
+     Diante do Trono  | Diante do Trono (Ao Vivo)                                    | 2007 F1 ao_vivo 
+     Gabriela Rocha   | Creio Que Tu És a Cura                                       | 2021 F3 estudio 
+     Julliany Souza   | Me Derramar                                                  | 2022 F3 estudio 
+
+Testes de associação (textual):
+  [agrupamento × fase] n=116 (sem ruído) | χ²=33.11, gl=20, p assintótico=0.0328, p permutação=0.0247 | V de Cramér=0.378 | células com esperado<5: 76%
+  [agrupamento × artista] n=116 (sem ruído) | χ²=312.78, gl=160, p assintótico=0.0000, p permutação=0.0001 | V de Cramér=0.519 | células com esperado<5: 100%
+  [agrupamento × gravação] n=116 (sem ruído) | χ²=21.18, gl=30, p assintótico=0.8820, p permutação=0.8219 | V de Cramér=0.247 | células com esperado<5: 82%
+  [agrupamento × fase (núcleo: sem infantil/playback/suspeitas)] n=93 (sem ruído) | χ²=32.43, gl=20, p assintótico=0.0389, p permutação=0.0275 | V de Cramér=0.418 | células com esperado<5: 82%
+
+==============================================================================
+4.5 FUSÃO MULTIMODAL (N = 162)
+==============================================================================
+Fundida: (162, 1536)
+Recuperação por artista:
+    Representação   k=1   k=5  k=10
+      Áudio (AST) 0.278 0.214 0.173
+Texto (BERTimbau) 0.228 0.168 0.137
+          Fundida 0.309 0.254 0.209
+Acaso: 0.059
+Fundida: 90% da variância em 85 componentes | 2D 13.3% | 3D 17.8%
+Confiabilidade UMAP Áudio (AST): 0.914
+Confiabilidade UMAP Texto (BERTimbau): 0.762
+Confiabilidade UMAP Fundida: 0.865
+
+Varredura do eps (fundida), min_samples = 5:
+ eps  agrupamentos  ruido  ruido_pct  maior
+0.20             3    147       90.7      5
+0.22             5    130       80.2     10
+0.24             5    129       79.6     10
+0.26             6    124       76.5     10
+0.28             6    123       75.9     10
+0.30             7    117       72.2     10
+0.32             7    107       66.0     11
+0.34             8     99       61.1     11
+0.36            12     68       42.0     12
+0.38            13     46       28.4     16
+0.40            12     45       27.8     18
+0.42            11     36       22.2     23
+0.44            10     26       16.0     29
+0.46             9     17       10.5     29
+0.48             7     14        8.6     53
+0.50             5     10        6.2     89
+0.52             5      5        3.1     89
+0.54             4      1        0.6     98
+0.56             2      1        0.6    149
+0.58             2      1        0.6    148
+0.60             1      1        0.6    161
+0.62             1      0        0.0    162
+0.64             1      0        0.0    162
+0.66             1      0        0.0    162
+0.68             1      0        0.0    162
+0.70             1      0        0.0    162
+0.72             1      0        0.0    162
+0.74             1      0        0.0    162
+0.76             1      0        0.0    162
+0.78             1      0        0.0    162
+0.80             1      0        0.0    162
+0.82             1      0        0.0    162
+0.84             1      0        0.0    162
+0.86             1      0        0.0    162
+0.88             1      0        0.0    162
+0.90             1      0        0.0    162
+0.92             1      0        0.0    162
+0.94             1      0        0.0    162
+0.96             1      0        0.0    162
+0.98             1      0        0.0    162
+1.00             1      0        0.0    162
+1.02             1      0        0.0    162
+1.04             1      0        0.0    162
+1.06             1      0        0.0    162
+1.08             1      0        0.0    162
+1.10             1      0        0.0    162
+1.12             1      0        0.0    162
+1.14             1      0        0.0    162
+1.16             1      0        0.0    162
+1.18             1      0        0.0    162
+1.20             1      0        0.0    162
+
+>>> eps adotado (fundida) = 0.38 [regra: ruído ≤ 30% e maior agrupamento ≤ 60%, máximo de agrupamentos] -> 13 agrupamentos, 46 ruído
+>>> Silhouette (fundida, no espaço UMAP, sem ruído): 0.575
+
+Agrupamento × fase (fundida):
+fase     F1  F2  F3  All
+cluster                 
+-1       10  23  13   46
+0         0   1   8    9
+1         3   5   8   16
+2         2   4   2    8
+3         2   8   1   11
+4         8   2   2   12
+5         0   1   8    9
+6         5   1   0    6
+7         0   2   3    5
+8         2   3   0    5
+9         0   4   8   12
+10        2   2   3    7
+11        0   1  10   11
+12        1   2   2    5
+All      35  59  68  162
+
+Agrupamento × condição de gravação (fundida):
+versao_t  acustico  ao_vivo  estudio  playback
+cluster                                       
+-1               1        9       36         0
+ 0               0        0        9         0
+ 1               0        8        8         0
+ 2               0        1        7         0
+ 3               0        4        7         0
+ 4               0        1        8         3
+ 5               0        2        7         0
+ 6               0        1        5         0
+ 7               1        2        2         0
+ 8               0        3        2         0
+ 9               0        6        6         0
+ 10              0        3        4         0
+ 11              0        6        5         0
+ 12              0        2        3         0
+
+Proporção de cada fase por agrupamento (fundida):
+fase        F1     F2     F3
+cluster                     
+-1       0.217  0.500  0.283
+0        0.000  0.111  0.889
+1        0.188  0.312  0.500
+2        0.250  0.500  0.250
+3        0.182  0.727  0.091
+4        0.667  0.167  0.167
+5        0.000  0.111  0.889
+6        0.833  0.167  0.000
+7        0.000  0.400  0.600
+8        0.400  0.600  0.000
+9        0.000  0.333  0.667
+10       0.286  0.286  0.429
+11       0.000  0.091  0.909
+12       0.200  0.400  0.400
+corpus   0.216  0.364  0.420
+
+Conteúdo dos agrupamentos (fundida) — [I]=infantil [P]=playback [S]=letra suspeita:
+
+--- RUÍDO (n=46) | fases {'F1': 10, 'F2': 23, 'F3': 13} | artista mais frequente: Diante do Trono (5/46) | anos 2000–2026
+     Aline Barros     | Ressuscita-me (Ao Vivo)                                      | 2011 F2 ao_vivo 
+     Anderson Freire  | Raridade                                                     | 2013 F2 estudio 
+     Anderson Freire  | Acalma o Meu Coração                                         | 2013 F2 estudio 
+     Anderson Freire  | A Glória é Tua                                               | 2018 F3 estudio [S]
+     Bruna Karla      | Deixar a Lágrima Rolar                                       | 2012 F2 estudio 
+     Bruna Karla      | Acima da Média                                               | 2012 F2 estudio 
+     Bruna Karla      | Jamais Deixarei Você                                         | 2012 F2 estudio [S]
+     Bruna Karla      | Cicatrizes                                                   | 2014 F2 estudio 
+     Casa Worship     | Eu Te Vejo Em Tudo                                           | 2019 F3 estudio 
+     Casa Worship     | Cruz (feat. Casa Worship)                                    | 2019 F3 estudio 
+     Cassiane         | Com Muito Louvor                                             | 2014 F2 estudio 
+     Cassiane         | A Carta                                                      | 2015 F2 estudio 
+     Diante do Trono  | Preciso de Ti (Ao Vivo)                                      | 2001 F1 ao_vivo 
+     Diante do Trono  | Coração Igual ao Teu (Ao Vivo)                               | 2001 F1 ao_vivo 
+     Diante do Trono  | Quero Subir (Ao Vivo)                                        | 2001 F1 ao_vivo 
+     Diante do Trono  | Eis-me Aqui                                                  | 2004 F1 estudio 
+     Diante do Trono  | Digno É o Cordeiro (Ao Vivo)                                 | 2009 F2 ao_vivo 
+     Fernanda Brum    | Amo o Senhor                                                 | 2002 F1 estudio 
+     Fernanda Brum    | Liberta-me                                                   | 2012 F2 estudio 
+     Fernandinho      | Todas As Coisas (Ao Vivo)                                    | 2009 F2 ao_vivo 
+     Fernandinho      | Nada Além do Sangue (feat. Paula Santos) [Acústico]         | 2014 F2 acustico 
+     Fernandinho      | Galileu (Ao Vivo)                                            | 2015 F2 ao_vivo 
+     Fernandinho      | Deus Não Está Morto                                        | 2018 F3 estudio 
+     Gabriela Rocha   | Teu Santo Nome                                               | 2014 F2 estudio 
+     Gabriela Rocha   | Ninguém Explica Deus (feat. Gabriela Rocha)                  | 2015 F2 estudio 
+     Gabriela Rocha   | Hino da Vitória                                              | 2022 F3 estudio 
+     Isadora Pompeo   | Eu Sei Que Vem (Ao Vivo)                                     | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Oi, Jesus                                                    | 2017 F3 estudio 
+     Isaias Saad      | Vou Além                                                     | 2018 F3 estudio 
+     Julliany Souza   | Me Derramar                                                  | 2022 F3 estudio 
+     Julliany Souza   | Tudo Sobre Ele                                               | 2024 F3 estudio 
+     Julliany Souza   | Canção Que Não Envelhece                                     | 2024 F3 estudio 
+     Julliany Souza   | AH, JESUS / CORAÇÃO IGUAL AO TEU                             | 2026 F3 estudio 
+     Oficina G3       | O Tempo                                                      | 2000 F1 estudio 
+     Oficina G3       | Além do Que os Olhos Podem Ver                               | 2006 F1 estudio 
+     Oficina G3       | Água Viva                                                    | 2013 F2 estudio 
+     Oficina G3       | Lágrimas (feat. Leonardo Gonçalves)                          | 2013 F2 estudio 
+     Oficina G3       | Encontro (feat. Roberto Diamanso)                            | 2013 F2 estudio 
+     Renascer Praise  | Eu me Rendo                                                  | 2006 F1 estudio 
+     Renascer Praise  | 1000 Graus (Live)                                            | 2013 F2 ao_vivo 
+     Renascer Praise  | Escape                                                       | 2023 F3 estudio 
+     Thalles Roberto  | Arde Outra Vez                                               | 2009 F2 estudio 
+     Thalles Roberto  | Deus da Minha Vida                                           | 2009 F2 estudio 
+     Voz da Verdade   | Projeto no Deserto                                           | 2002 F1 estudio 
+     Voz da Verdade   | Além Do Rio Azul                                             | 2007 F1 estudio 
+     Voz da Verdade   | Um Novo Ser (feat. Voz da Verdade)                           | 2010 F2 estudio 
+
+--- Agrupamento 0 (n=9) | fases {'F1': 0, 'F2': 1, 'F3': 8} | artista mais frequente: Aline Barros (8/9) | anos 2013–2026
+     Aline Barros     | Sabão Animado                                                | 2026 F3 estudio [I]
+     Aline Barros     | Pedro, Tiago E João                                          | 2026 F3 estudio [I]
+     Aline Barros     | Homenzinho Torto                                             | 2026 F3 estudio [I]
+     Aline Barros     | Estou Seguindo A Jesus Cristo                                | 2026 F3 estudio [I]
+     Aline Barros     | Dança do Pinguim                                             | 2026 F3 estudio [I]
+     Aline Barros     | Dança Do Canguru                                             | 2026 F3 estudio [I]
+     Aline Barros     | Chévere                                                      | 2026 F3 estudio [I]
+     Aline Barros     | Cabeça, Ombro, Joelho e Pé                                   | 2026 F3 estudio [I]
+     Thalles Roberto  | Filho Meu                                                    | 2013 F2 estudio 
+
+--- Agrupamento 1 (n=16) | fases {'F1': 3, 'F2': 5, 'F3': 8} | artista mais frequente: Trazendo a Arca (4/16) | anos 2006–2023
+     Casa Worship     | Yeshua                                                       | 2020 F3 estudio 
+     Cassiane         | Amigo Espírito Santo                                         | 2011 F2 estudio 
+     Diante do Trono  | Canção do Apocalipse (Live)                                  | 2010 F2 ao_vivo 
+     Fernanda Brum    | Onde o Fogo Não Apaga (Ao Vivo)                              | 2023 F3 ao_vivo 
+     Fernanda Brum    | Romanos 8:26 (Ao Vivo)                                       | 2023 F3 ao_vivo 
+     Fernandinho      | Uma Coisa Peço Ao Senhor (Ao Vivo)                          | 2012 F2 ao_vivo [S]
+     Gabriela Rocha   | Creio Que Tu És a Cura                                       | 2021 F3 estudio 
+     Isadora Pompeo   | Toca em Mim de Novo (Ao Vivo)                                | 2017 F3 ao_vivo 
+     Isaias Saad      | Ousado Amor                                                  | 2018 F3 estudio 
+     Renascer Praise  | Há um Lugar (Ao vivo)                                        | 2006 F1 ao_vivo [S]
+     Renascer Praise  | Pelo Sangue (Ao Vivo)                                        | 2012 F2 ao_vivo [S]
+     Renascer Praise  | Restitui (Live)                                              | 2013 F2 ao_vivo 
+     Trazendo a Arca  | Tua Graça Me Basta                                           | 2006 F1 estudio 
+     Trazendo a Arca  | Olha Pra Mim                                                 | 2006 F1 estudio 
+     Trazendo a Arca  | Lembra Senhor                                                | 2020 F3 estudio 
+     Trazendo a Arca  | Sobre as Águas                                               | 2020 F3 estudio [S]
+
+--- Agrupamento 2 (n=8) | fases {'F1': 2, 'F2': 4, 'F3': 2} | artista mais frequente: Fernanda Brum (3/8) | anos 2000–2019
+     Bruna Karla      | Quando Eu Chorar                                             | 2009 F2 estudio [S]
+     Cassiane         | O Leão e o Cordeiro                                          | 2018 F3 estudio [S]
+     Diante do Trono  | Águas Purificadoras (Ao Vivo)                                | 2000 F1 ao_vivo 
+     Fernanda Brum    | Cura-me                                                      | 2008 F1 estudio 
+     Fernanda Brum    | A Tua Glória Faz                                             | 2010 F2 estudio 
+     Fernanda Brum    | O Que Sua Glória Fez Comigo                                  | 2015 F2 estudio [S]
+     Gabriela Rocha   | Diz                                                          | 2019 F3 estudio 
+     Oficina G3       | Aos Pés da Cruz                                              | 2013 F2 estudio 
+
+--- Agrupamento 3 (n=11) | fases {'F1': 2, 'F2': 8, 'F3': 1} | artista mais frequente: Anderson Freire (5/11) | anos 2000–2019
+     Aline Barros     | Sonda-me, Usa-me (Ao Vivo)                                   | 2004 F1 ao_vivo [S]
+     Anderson Freire  | Efésios 6                                                    | 2014 F2 estudio 
+     Anderson Freire  | Coração Valente                                              | 2014 F2 estudio [S]
+     Anderson Freire  | Canção do Céu                                                | 2014 F2 estudio 
+     Anderson Freire  | O Mapa do Tesouro (feat. Gisele Nascimento)                  | 2014 F2 estudio 
+     Anderson Freire  | Primeira Essência (Jardim Particular) [feat. Irmaos Freire]  | 2014 F2 estudio 
+     Bruna Karla      | Deus Vem Me Socorrer (Ao Vivo)                               | 2011 F2 ao_vivo 
+     Casa Worship     | O Céu É O Meu Lugar                                          | 2019 F3 estudio 
+     Diante do Trono  | O Cheiro das Águas (Ao Vivo)                                 | 2000 F1 ao_vivo 
+     Fernanda Brum    | Não é Tarde (feat. Fernanda Brum)                            | 2014 F2 estudio 
+     Thalles Roberto  | Escrita pelo Dedo de Deus (Ao Vivo)                          | 2013 F2 ao_vivo 
+
+--- Agrupamento 4 (n=12) | fases {'F1': 8, 'F2': 2, 'F3': 2} | artista mais frequente: Voz da Verdade (5/12) | anos 2001–2022
+     Anderson Freire  | A Igreja Vem                                                 | 2013 F2 estudio 
+     Bruna Karla      | Que Bom Você Chegou                                          | 2009 F2 estudio [S]
+     Cassiane         | 500 Graus                                                    | 2001 F1 estudio 
+     Cassiane         | Minha Bênção                                                 | 2001 F1 estudio 
+     Cassiane         | A Cura                                                       | 2003 F1 estudio 
+     Cassiane         | Hino da Vitória (Playback)                                   | 2007 F1 playback [P]
+     Diante do Trono  | Diante do Trono (Ao Vivo)                                    | 2007 F1 ao_vivo 
+     Voz da Verdade   | Voz da Verdade                                               | 2001 F1 estudio 
+     Voz da Verdade   | Escudo                                                       | 2007 F1 estudio 
+     Voz da Verdade   | Sou Um Milagre                                               | 2007 F1 estudio 
+     Voz da Verdade   | Espelho (Playback)                                           | 2021 F3 playback [P]
+     Voz da Verdade   | O Escudo (Playback)                                          | 2022 F3 playback [P]
+
+--- Agrupamento 5 (n=9) | fases {'F1': 0, 'F2': 1, 'F3': 8} | artista mais frequente: Isaias Saad (4/9) | anos 2009–2026
+     Bruna Karla      | Sou Humano                                                   | 2009 F2 estudio 
+     Bruna Karla      | Tudo é Possível                                              | 2019 F3 estudio 
+     Cassiane         | Todavia Me Alegrarei - Drive In                              | 2020 F3 estudio 
+     Gabriela Rocha   | Lugar Secreto                                                | 2017 F3 estudio 
+     Gabriela Rocha   | Eu Navegarei                                                 | 2018 F3 estudio 
+     Isaias Saad      | Espírito Vem (feat. Juliano Son)                             | 2018 F3 estudio 
+     Isaias Saad      | Enche - Me (Ao Vivo)                                         | 2019 F3 ao_vivo 
+     Isaias Saad      | Inexplicável Amor (Ao Vivo)                                  | 2019 F3 ao_vivo 
+     Isaias Saad      | Deus de Detalhes                                             | 2026 F3 estudio 
+
+--- Agrupamento 6 (n=6) | fases {'F1': 5, 'F2': 1, 'F3': 0} | artista mais frequente: Oficina G3 (2/6) | anos 2000–2013
+     Fernanda Brum    | Espírito Santo                                               | 2002 F1 estudio 
+     Oficina G3       | Perfeito Amor                                                | 2000 F1 estudio 
+     Oficina G3       | Incondicional                                                | 2008 F1 estudio 
+     Thalles Roberto  | Nada Além de Ti (feat. Gabriela Rocha) [Ao Vivo]             | 2013 F2 ao_vivo 
+     Voz da Verdade   | Pra Que                                                      | 2002 F1 estudio 
+     Voz da Verdade   | Renova - Me                                                  | 2007 F1 estudio 
+
+--- Agrupamento 7 (n=5) | fases {'F1': 0, 'F2': 2, 'F3': 3} | artista mais frequente: Fernanda Brum (1/5) | anos 2012–2019
+     Casa Worship     | Sinto Fluir (Ao Vivo)                                        | 2019 F3 ao_vivo 
+     Fernanda Brum    | Eu Vou Abrir o Meu Coração (feat. Fernanda Brum) [Acústico | 2014 F2 acustico [S]
+     Isaias Saad      | Estou Aqui (feat. Luma Elpidio)                              | 2018 F3 estudio 
+     Renascer Praise  | Plano Melhor (Ao Vivo)                                       | 2017 F3 ao_vivo 
+     Trazendo a Arca  | Deus de Promessas                                            | 2012 F2 estudio 
+
+--- Agrupamento 8 (n=5) | fases {'F1': 2, 'F2': 3, 'F3': 0} | artista mais frequente: Renascer Praise (3/5) | anos 2006–2016
+     Oficina G3       | João                                                         | 2016 F2 estudio 
+     Renascer Praise  | Andando Sóbre as Águas (Ao vivo)                             | 2006 F1 ao_vivo 
+     Renascer Praise  | Novo Dia, Novo Tempo (Ao Vivo)                               | 2012 F2 ao_vivo 
+     Renascer Praise  | Nada Se Compara (Ao Vivo)                                    | 2012 F2 ao_vivo 
+     Trazendo a Arca  | Trazendo A Arca                                              | 2006 F1 estudio 
+
+--- Agrupamento 9 (n=12) | fases {'F1': 0, 'F2': 4, 'F3': 8} | artista mais frequente: Fernandinho (3/12) | anos 2009–2025
+     Casa Worship     | A Casa É Sua (Ao Vivo)                                       | 2019 F3 ao_vivo 
+     Casa Worship     | Atraídos Pelo Fogo                                           | 2019 F3 estudio 
+     Casa Worship     | Vento Impetuoso                                              | 2019 F3 estudio 
+     Fernandinho      | Grandes Coisas (Ao Vivo)                                     | 2009 F2 ao_vivo 
+     Fernandinho      | Caia Fogo (Ao Vivo)                                          | 2012 F2 ao_vivo 
+     Fernandinho      | O Hino (Ao Vivo)                                             | 2012 F2 ao_vivo 
+     Gabriela Rocha   | Atos 2                                                       | 2016 F2 estudio 
+     Gabriela Rocha   | Os Sonhos de Deus                                            | 2022 F3 estudio 
+     Gabriela Rocha   | Me Atraiu (Ao Vivo)                                          | 2023 F3 ao_vivo 
+     Isaias Saad      | Ruja o Leão / Que Se Abram os Céus (Ao Vivo)                 | 2021 F3 ao_vivo 
+     Julliany Souza   | Como Na Primeira Vez + Eu Navegarei                          | 2022 F3 estudio [S]
+     Julliany Souza   | Eu e Minha Casa                                              | 2025 F3 estudio [S]
+
+--- Agrupamento 10 (n=7) | fases {'F1': 2, 'F2': 2, 'F3': 3} | artista mais frequente: Trazendo a Arca (2/7) | anos 2007–2023
+     Fernandinho      | Ainda Que a Figueira (Ao Vivo)                               | 2009 F2 ao_vivo 
+     Isadora Pompeo   | Hey, Pai (feat. Marcela Tais) [Ao Vivo]                      | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Bênçãos Que Não Têm Fim (Counting My Blessings)              | 2023 F3 estudio 
+     Thalles Roberto  | Pai Eu Não Confio em Mim                                     | 2013 F2 estudio 
+     Thalles Roberto  | A Resposta                                                   | 2017 F3 estudio 
+     Trazendo a Arca  | Marca da Promessa (Ao Vivo)                                  | 2007 F1 ao_vivo 
+     Trazendo a Arca  | Já Posso Suportar (feat. Trazendo a Arca)                    | 2008 F1 estudio 
+
+--- Agrupamento 11 (n=11) | fases {'F1': 0, 'F2': 1, 'F3': 10} | artista mais frequente: Isadora Pompeo (4/11) | anos 2013–2025
+     Casa Worship     | Era Eu                                                       | 2019 F3 estudio 
+     Isadora Pompeo   | Minha Morada (Ao Vivo)                                       | 2017 F3 ao_vivo 
+     Isadora Pompeo   | Eu Tenho Você                                                | 2021 F3 estudio 
+     Isadora Pompeo   | Ovelhinha (Ao Vivo)                                          | 2024 F3 ao_vivo 
+     Isadora Pompeo   | Aliança (Ao Vivo)                                            | 2024 F3 ao_vivo 
+     Isaias Saad      | Seu Amor                                                     | 2019 F3 estudio 
+     Julliany Souza   | Lindo Momento (Ao Vivo)                                      | 2024 F3 ao_vivo 
+     Julliany Souza   | Quem É Esse? (Ao Vivo)                                       | 2025 F3 ao_vivo 
+     Thalles Roberto  | Eu Escolho Deus (Ao Vivo)                                    | 2013 F2 ao_vivo [S]
+     Thalles Roberto  | Mesmo Sem Entender                                           | 2019 F3 estudio [S]
+     Thalles Roberto  | Escolho Deus                                                 | 2020 F3 estudio [S]
+
+--- Agrupamento 12 (n=5) | fases {'F1': 1, 'F2': 2, 'F3': 2} | artista mais frequente: Diante do Trono (1/5) | anos 2008–2022
+     Diante do Trono  | Me Ama (Live)                                                | 2011 F2 ao_vivo 
+     Fernandinho      | A Alegria do Senhor (Ao Vivo)                                | 2012 F2 ao_vivo 
+     Isadora Pompeo   | Seja Forte                                                   | 2020 F3 estudio 
+     Isaias Saad      | Bondade de Deus (En Vivo)                                    | 2022 F3 estudio 
+     Oficina G3       | Meus Próprios Meios                                          | 2008 F1 estudio 
+
+Testes de associação (fundida):
+  [agrupamento × fase] n=116 (sem ruído) | χ²=70.93, gl=24, p assintótico=0.0000, p permutação=0.0001 | V de Cramér=0.553 | células com esperado<5: 87%
+  [agrupamento × artista] n=116 (sem ruído) | χ²=425.59, gl=192, p assintótico=0.0000, p permutação=0.0001 | V de Cramér=0.553 | células com esperado<5: 100%
+  [agrupamento × gravação] n=116 (sem ruído) | χ²=66.09, gl=36, p assintótico=0.0016, p permutação=0.0034 | V de Cramér=0.436 | células com esperado<5: 83%
+  [agrupamento × fase (núcleo: sem infantil/playback/suspeitas)] n=89 (sem ruído) | χ²=69.30, gl=24, p assintótico=0.0000, p permutação=0.0001 | V de Cramér=0.624 | células com esperado<5: 97%
+
+==============================================================================
+4.6 TESTES ESTATÍSTICOS ENTRE FASES — Kruskal-Wallis
+==============================================================================
+
+--- Corpus completo (n=162; F1=35, F2=59, F3=68) | α Bonferroni = 0.0125
+Andamento (BPM): H=0.62, p=0.7333, ε²=0.004 -> não significativo | médias {'F1': 117.014, 'F2': 119.112, 'F3': 121.816} | medianas {'F1': 123.047, 'F2': 123.047, 'F3': 129.199}
+Spectral Centroid (Hz): H=1.10, p=0.5772, ε²=0.007 -> não significativo | médias {'F1': 2030.698, 'F2': 2063.035, 'F3': 1963.704} | medianas {'F1': 2025.874, 'F2': 1996.204, 'F3': 1978.559}
+Energia (RMS): H=12.79, p=0.0017, ε²=0.079 -> SIGNIFICATIVO | médias {'F1': 0.126, 'F2': 0.164, 'F3': 0.179} | medianas {'F1': 0.104, 'F2': 0.15, 'F3': 0.183}
+     post-hoc F1×F2: U=714, p=0.0129, p ajustado (×3)=0.0386
+     post-hoc F1×F3: U=695, p=0.0006, p ajustado (×3)=0.0017
+     post-hoc F2×F3: U=1709, p=0.1518, p ajustado (×3)=0.4553
+Taxa de cruzamento por zero: H=1.64, p=0.4408, ε²=0.010 -> não significativo | médias {'F1': 0.088, 'F2': 0.086, 'F3': 0.082} | medianas {'F1': 0.084, 'F2': 0.084, 'F3': 0.081}
+
+--- Somente gravações de estúdio (n=109; F1=24, F2=36, F3=49) | α Bonferroni = 0.0125
+Andamento (BPM): H=0.02, p=0.9908, ε²=0.000 -> não significativo | médias {'F1': 118.935, 'F2': 120.001, 'F3': 119.916} | medianas {'F1': 126.123, 'F2': 123.047, 'F3': 129.199}
+Spectral Centroid (Hz): H=1.09, p=0.5791, ε²=0.010 -> não significativo | médias {'F1': 2015.999, 'F2': 1996.178, 'F3': 1880.256} | medianas {'F1': 1935.038, 'F2': 1953.086, 'F3': 1928.086}
+Energia (RMS): H=10.68, p=0.0048, ε²=0.099 -> SIGNIFICATIVO | médias {'F1': 0.122, 'F2': 0.155, 'F3': 0.184} | medianas {'F1': 0.1, 'F2': 0.144, 'F3': 0.191}
+     post-hoc F1×F2: U=300, p=0.0472, p ajustado (×3)=0.1417
+     post-hoc F1×F3: U=332, p=0.0027, p ajustado (×3)=0.0081
+     post-hoc F2×F3: U=681, p=0.0745, p ajustado (×3)=0.2236
+Taxa de cruzamento por zero: H=1.84, p=0.3977, ε²=0.017 -> não significativo | médias {'F1': 0.088, 'F2': 0.084, 'F3': 0.079} | medianas {'F1': 0.083, 'F2': 0.082, 'F3': 0.08}
+
+--- Núcleo (sem infantil, playback e letras suspeitas) (n=133; F1=32, F2=50, F3=51) | α Bonferroni = 0.0125
+Andamento (BPM): H=0.36, p=0.8370, ε²=0.003 -> não significativo | médias {'F1': 118.286, 'F2': 121.881, 'F3': 120.343} | medianas {'F1': 126.123, 'F2': 129.199, 'F3': 129.199}
+Spectral Centroid (Hz): H=2.11, p=0.3478, ε²=0.016 -> não significativo | médias {'F1': 2027.867, 'F2': 2108.761, 'F3': 1961.119} | medianas {'F1': 2014.313, 'F2': 2056.081, 'F3': 1930.663}
+Energia (RMS): H=9.33, p=0.0094, ε²=0.071 -> SIGNIFICATIVO | médias {'F1': 0.127, 'F2': 0.173, 'F3': 0.175} | medianas {'F1': 0.105, 'F2': 0.161, 'F3': 0.177}
+     post-hoc F1×F2: U=512, p=0.0063, p ajustado (×3)=0.0188
+     post-hoc F1×F3: U=525, p=0.0066, p ajustado (×3)=0.0197
+     post-hoc F2×F3: U=1235, p=0.7885, p ajustado (×3)=1.0000
+Taxa de cruzamento por zero: H=1.30, p=0.5221, ε²=0.010 -> não significativo | médias {'F1': 0.088, 'F2': 0.087, 'F3': 0.082} | medianas {'F1': 0.083, 'F2': 0.085, 'F3': 0.081}
+
+--- Estúdio, sem repertório infantil (n=101; F1=24, F2=36, F3=41) | α Bonferroni = 0.0125
+Andamento (BPM): H=0.12, p=0.9406, ε²=0.001 -> não significativo | médias {'F1': 118.935, 'F2': 120.001, 'F3': 117.953} | medianas {'F1': 126.123, 'F2': 123.047, 'F3': 123.047}
+Spectral Centroid (Hz): H=3.29, p=0.1930, ε²=0.033 -> não significativo | médias {'F1': 2015.999, 'F2': 1996.178, 'F3': 1809.185} | medianas {'F1': 1935.038, 'F2': 1953.086, 'F3': 1861.619}
+Energia (RMS): H=7.20, p=0.0274, ε²=0.072 -> não significativo | médias {'F1': 0.122, 'F2': 0.155, 'F3': 0.174} | medianas {'F1': 0.1, 'F2': 0.144, 'F3': 0.181}
+Taxa de cruzamento por zero: H=2.69, p=0.2605, ε²=0.027 -> não significativo | médias {'F1': 0.088, 'F2': 0.084, 'F3': 0.077} | medianas {'F1': 0.083, 'F2': 0.082, 'F3': 0.078}
+
+Energia média (RMS) por condição de gravação:
+          count   mean  median
+versao                        
+acustico      2  0.194   0.194
+ao_vivo      48  0.168   0.171
+estudio     109  0.161   0.159
+playback      3  0.092   0.096
+
+==============================================================================
+RESUMO DOS EPS ADOTADOS
+==============================================================================
+acústico 31: 0.38 | AST: 0.34 | textual: 0.38 | fundida: 0.38
