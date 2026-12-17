@@ -1,0 +1,16 @@
+# Ambiente de execução original: Kaggle Notebooks (Python 3.12/3.13).
+# Versões fixadas apenas onde foram registradas na execução original.
+pandas
+numpy
+scipy
+scikit-learn
+umap-learn
+matplotlib
+requests
+beautifulsoup4
+librosa==0.11.0
+torch==2.10.0
+torchvision
+transformers==5.0.0
+# apenas para o notebook 00 (teste de cobertura do Genius):
+lyricsgenius

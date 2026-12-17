@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite-o conforme abaixo."
+title: "Código e dados derivados do TCC: Análise das características acústicas e textuais da música gospel brasileira no século XXI com recuperação de informação musical e processamento de linguagem natural"
+type: software
+authors:
+  - family-names: Bino
+    given-names: Gabriel Fernandes
+    affiliation: "Instituto Federal de Santa Catarina (IFSC), Câmpus Caçador"
+version: "1.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/gabrielbino/tcc-gospel-mir-pln"
+keywords:
+  - music information retrieval
+  - processamento de linguagem natural
+  - música gospel brasileira
+  - BERTimbau
+  - Audio Spectrogram Transformer
